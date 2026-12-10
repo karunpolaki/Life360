@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10191e">
+<meta name="theme-color" content="#4608c8">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Life360</title>
@@ -36,7 +36,7 @@ p{margin:0 0 10px}
 button,input,select{font:inherit;color:inherit}
 .top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:8px max(4vw,16px)}
 .brand{font:700 24px/1.2 "Anek Telugu",sans-serif;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.brand i{width:16px;height:16px;border-radius:4px;background:linear-gradient(90deg,var(--grn) 50%,var(--red) 50%)}
+.brand .logo{width:30px;height:30px;flex:none}
 #sync{font:500 13px/1.3 "Noto Sans Telugu",sans-serif;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
 .tabs{display:flex;gap:2px;margin-left:auto}
 .tabs a{color:var(--mute);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;font-size:15px;white-space:nowrap}
@@ -193,7 +193,7 @@ textarea.inp{font:16px/1.5 "Noto Sans Telugu",sans-serif;resize:vertical}
 </head>
 <body>
 <header class="top">
-  <div class="brand"><i></i>Life360 <small id="sync">కనెక్ట్ అవుతోంది…</small></div>
+  <div class="brand"><img class="logo" src="data:image/png;base64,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" alt="" width="30" height="30">Life360 <small id="sync">కనెక్ట్ అవుతోంది…</small></div>
   <div class="secs" id="secs" aria-label="సెక్షన్లు"><a href="#home" data-s="money">డబ్బు</a><a href="#p-notes" data-s="p">పర్సనల్</a><a href="#o-notes" data-s="o">ఆఫీస్</a></div>
   <nav class="tabs" id="nav" aria-label="విభాగాలు"></nav>
   <div class="mon" id="mon"><button class="ib" id="mprev" aria-label="గత నెల">‹</button><b id="mlabel"></b><button class="ib" id="mnext" aria-label="తర్వాతి నెల">›</button></div>
@@ -228,18 +228,19 @@ const daysTo=d=>{const t=new Date();t.setHours(0,0,0,0);return Math.round((d-t)/
 function nextOn(day){const t=new Date();t.setHours(0,0,0,0);for(let k=0;k<3;k++){const y=t.getFullYear(),m=t.getMonth()+k,dim=new Date(y,m+1,0).getDate(),d=new Date(y,m,Math.min(Math.max(1,day||1),dim));if(d>=t)return d}return t}
 
 /* ---------- categories ---------- */
-const INC=[['salary','జాబ్ శాలరీ'],['job2','రెండో జాబ్ శాలరీ'],['bonus','బోనస్ / ఇన్సెంటివ్'],['shop','షాప్ ఆదాయం'],['yt','YouTube'],['fb','Facebook'],['interest','వడ్డీ / డివిడెండ్'],['back','తిరిగి వచ్చిన అప్పు'],['gift_in','గిఫ్ట్ వచ్చింది'],['other_in','ఇతర ఆదాయం']];
+const INC=[['salary','జాబ్ శాలరీ'],['job2','రెండో జాబ్ శాలరీ'],['bonus','బోనస్ / ఇన్సెంటివ్'],['shop','షాప్ ఆదాయం'],['yt','YouTube'],['fb','Facebook'],['interest','వడ్డీ / డివిడెండ్'],['back','రీఫండ్ / తిరిగి వచ్చిన డబ్బు'],['lendback','అప్పు తిరిగి వచ్చింది (అసలు)'],['lendint','అప్పుపై వడ్డీ వచ్చింది'],['gift_in','గిఫ్ట్ వచ్చింది'],['other_in','ఇతర ఆదాయం']];
 const GROUPS=[
  {id:'home',n:'ఇల్లు',k:'exp',col:'#1971c2',c:[['rent','ఇంటి రెంట్'],['power','కరెంట్ బిల్'],['water','నీళ్ల బిల్'],['gas','గ్యాస్ సిలిండర్'],['wifi','ఇంటర్నెట్ / WiFi'],['mobile','మొబైల్ రీఛార్జ్'],['repair','ఇంటి రిపేర్లు / సామాన్లు']]},
  {id:'family',n:'ఫ్యామిలీ',k:'exp',col:'#d9480f',c:[['kirana','కిరాణా'],['veg','కూరగాయలు / పండ్లు'],['milk','పాలు'],['meat','మాంసం / చేపలు'],['school','స్కూల్ ఫీజు / బుక్స్'],['kids','పిల్లల ఖర్చులు'],['parents','తల్లిదండ్రులకు'],['med','మెడిసిన్స్ / హాస్పిటల్']]},
  {id:'travel',n:'ప్రయాణం / బైక్',k:'exp',col:'#7048e8',c:[['petrol','బైక్ పెట్రోల్'],['bikesvc','బైక్ సర్వీస్ / రిపేర్'],['bikeins','వెహికల్ ఇన్సూరెన్స్'],['bus','బస్ / ఆటో / ట్రైన్']]},
- {id:'personal',n:'పర్సనల్',k:'exp',col:'#c2255c',c:[['outfood','బయట భోజనం / టిఫిన్',1],['tea','టీ / స్నాక్స్',1],['clothes','బట్టలు / చెప్పులు',1],['ott','OTT సబ్‌స్క్రిప్షన్స్',1],['fun','సినిమాలు / విహారం',1],['care','సెలూన్ / పర్సనల్ కేర్']]},
+ {id:'personal',n:'పర్సనల్',k:'exp',col:'#c2255c',c:[['outfood','బయట భోజనం / టిఫిన్',1],['tea','టీ / స్నాక్స్',1],['clothes','బట్టలు / చెప్పులు',1],['ott','OTT సబ్‌స్క్రిప్షన్స్ (Prime, Hotstar…)',1],['subs','యాప్ సబ్‌స్క్రిప్షన్స్ (Claude, YouTube Premium…)'],['course','కోర్సులు / ట్రైనింగ్'],['fun','సినిమాలు / విహారం',1],['care','సెలూన్ / పర్సనల్ కేర్']]},
  {id:'occasion',n:'పండుగలు / ఫంక్షన్లు',k:'exp',col:'#e67700',c:[['festival','పండుగలు'],['function','పెళ్లిళ్లు / ఫంక్షన్లు'],['gifts','గిఫ్ట్స్ ఇచ్చింది',1],['temple','దేవాలయం / విరాళం']]},
  {id:'ins',n:'ఇన్సూరెన్స్',k:'exp',col:'#0c8599',c:[['health','హెల్త్ ఇన్సూరెన్స్'],['term','టర్మ్ ఇన్సూరెన్స్'],['life','LIC / ఇతర ఇన్సూరెన్స్']]},
  {id:'biz',n:'వ్యాపార ఖర్చులు',k:'exp',col:'#5c940d',c:[['stock','షాప్ సరుకు',0,'shop'],['shoprent','షాప్ రెంట్ / కరెంట్',0,'shop'],['shopother','షాప్ ఇతర ఖర్చులు',0,'shop'],['ytexp','YouTube ఖర్చులు',0,'yt'],['fbexp','Facebook ఖర్చులు / యాడ్స్',0,'fb']]},
  {id:'other',n:'ఇతరాలు',k:'exp',col:'#868e96',c:[['misc','ఇతర ఖర్చులు'],['fine','ఫైన్ / లేట్ ఫీజు']]},
  {id:'save',n:'సేవింగ్స్ / ఇన్వెస్ట్‌మెంట్',k:'save',col:'#2e6f8e',c:[['sip','SIP / మ్యూచువల్ ఫండ్'],['rd','RD'],['fd','FD'],['gold','బంగారం'],['chit','చిట్టీ'],['emerg','ఎమర్జెన్సీ ఫండ్']]},
  {id:'loan',n:'లోన్ EMIలు',k:'loan',col:'#495057',c:[['emi','లోన్ EMI']]},
+ {id:'lend',n:'అప్పు ఇచ్చింది',k:'lend',col:'#9c36b5',c:[['lent','అప్పు ఇచ్చింది']]},
  {id:'cardpay',n:'క్రెడిట్ కార్డ్ బిల్',k:'cardpay',col:'#cf1109',c:[['cardpay','కార్డ్ బిల్ చెల్లింపు']]}
 ];
 const G=Object.fromEntries(GROUPS.map(g=>[g.id,g]));
@@ -250,7 +251,7 @@ const ST={active:'వాడుతున్నాను',closing:'క్లోజ
 
 let S=fresh(),demo=false,CAT={},ALL=[];
 let VK=null,VD=null,NC={},lastAct=Date.now();
-function fresh(){return {cfg:{custom:[],loans:[],cards:[],rec:[],goals:[],annual:[],budgets:{}},tx:{},notes:{},vault:null}}
+function fresh(){return {cfg:{custom:[],loans:[],cards:[],rec:[],goals:[],annual:[],lends:[],budgets:{}},tx:{},notes:{},vault:null}}
 const clone=o=>JSON.parse(JSON.stringify(o));
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 function buildCats(){CAT={};INC.forEach(([id,n])=>CAT[id]={id,n,g:'in',t:'in'});GROUPS.forEach(g=>g.c.forEach(([id,n,w,link])=>CAT[id]={id,n,g:g.id,t:'out',want:!!w,link}));(S.cfg.custom||[]).forEach(c=>{if(c.g==='in'||G[c.g])CAT[c.id]={id:c.id,n:c.n,g:c.g,t:c.g==='in'?'in':'out',want:false,custom:1}})}
@@ -263,15 +264,15 @@ function buildAll(){ALL=Object.values(S.tx).flat()}
 
 /* ---------- calculations ---------- */
 function summary(ym){
- const L=mtx(ym);let inc=0,exp=0,save=0,emi=0,cardpay=0,want=0;const byCat={},byGroup={},bySrc={},biz={};
+ const L=mtx(ym);let inc=0,exp=0,save=0,emi=0,cardpay=0,want=0,lendOut=0,lendIn=0;const byCat={},byGroup={},bySrc={},biz={};
  for(const x of L){
-  if(x.t==='in'){inc+=x.a;bySrc[x.c]=(bySrc[x.c]||0)+x.a;continue}
+  if(x.t==='in'){if(x.c==='lendback')lendIn+=x.a;else inc+=x.a;bySrc[x.c]=(bySrc[x.c]||0)+x.a;continue}
   const g=grpOf(x.c);if(g.k==='cardpay'){cardpay+=x.a;continue}
   byGroup[g.id]=(byGroup[g.id]||0)+x.a;byCat[x.c]=(byCat[x.c]||0)+x.a;
-  if(g.k==='save')save+=x.a;else if(g.k==='loan')emi+=x.a;else{exp+=x.a;if(x.nw==='want')want+=x.a}
+  if(g.k==='save')save+=x.a;else if(g.k==='loan')emi+=x.a;else if(g.k==='lend')lendOut+=x.a;else{exp+=x.a;if(x.nw==='want')want+=x.a}
   const ln=CAT[x.c]?.link;if(ln)biz[ln]=(biz[ln]||0)+x.a;
  }
- return {L,inc,exp,save,emi,cardpay,want,left:inc-exp-save-emi,byCat,byGroup,bySrc,biz};
+ return {L,inc,exp,save,emi,cardpay,want,lendOut,lendIn,left:inc+lendIn-exp-save-emi-lendOut,byCat,byGroup,bySrc,biz};
 }
 function loanBal(L){let b=num(L.bal);const r=num(L.rate)/1200;const pays=ALL.filter(x=>x.c==='emi'&&x.l===L.id&&x.d>L.asOf).sort((a,c)=>a.d<c.d?-1:1);for(const p of pays){b=b*(1+r)-p.a;if(b<0)b=0}return b}
 function payoff(b,r,emi){if(b<=0)return {n:0,int:0};if(emi<=0||emi<=b*r)return null;let bb=b,int=0,k=0;while(bb>0.5&&k<600){const i=bb*r;int+=i;bb=bb+i-emi;k++}return {n:k,int}}
@@ -358,22 +359,25 @@ function demoData(){
  D.cfg.loans=[{id:'L1',name:'పర్సనల్ లోన్',lender:'బ్యాంక్',orig:300000,bal:214000,asOf,rate:14,emi:8500,day:5},{id:'L2',name:'బైక్ లోన్',lender:'ఫైనాన్స్ కంపెనీ',orig:90000,bal:41000,asOf,rate:10.5,emi:3200,day:10},{id:'L3',name:'గోల్డ్ లోన్',lender:'బ్యాంక్',orig:60000,bal:60000,asOf,rate:9,emi:2500,day:15}];
  D.cfg.cards=[{id:'C1',name:'కార్డ్ A',bank:'బ్యాంక్ A',limit:100000,out:38000,asOf,bill:18,due:7,fee:500,apr:3.6,st:'active',chk:{}},{id:'C2',name:'కార్డ్ B',bank:'బ్యాంక్ B',limit:50000,out:12000,asOf,bill:3,due:22,fee:999,apr:3.75,st:'closing',target:ymd(tg),chk:{pts:1}}];
  D.cfg.budgets={'g:family':18000,'g:personal':4000,'g:travel':3500,'c:petrol':3000,'c:outfood':2000};
- D.cfg.rec=[{id:'R1',c:'salary',a:45000,day:1,m:'bank',auto:1,last:cm},{id:'R2',c:'rent',a:9000,day:3,m:'bank',auto:1,last:cm},{id:'R3',c:'emi',l:'L1',a:8500,day:5,m:'bank',auto:1,last:cm},{id:'R4',c:'sip',a:3000,day:5,m:'bank',auto:1,last:cm},{id:'R5',c:'ott',a:499,day:11,m:'card',k:'C1',auto:1,last:cm},{id:'R6',c:'school',a:3500,day:10,m:'bank',auto:0,last:pm},{id:'R7',c:'gas',a:950,day:4,m:'cash',auto:0,last:pm}];
+ const nm=addM(cm,1),tdd=new Date(),pl=n=>{const t=new Date(tdd);t.setDate(t.getDate()+n);return ymd(t)};
+ D.cfg.rec=[{id:'R1',c:'salary',a:45000,unit:'m',every:1,dom:1,next:nm+'-01',m:'bank',auto:1},{id:'R2',c:'rent',a:9000,unit:'m',every:1,dom:3,next:nm+'-03',m:'bank',auto:1},{id:'R3',c:'emi',l:'L1',a:8500,unit:'m',every:1,dom:5,next:nm+'-05',m:'bank',auto:1},{id:'R4',c:'sip',a:3000,unit:'m',every:1,dom:5,next:nm+'-05',m:'bank',auto:1},{id:'R5',c:'ott',n:'Netflix',a:499,unit:'m',every:1,dom:11,next:pl(1),m:'card',k:'C1',auto:1},{id:'R6',c:'school',a:3500,unit:'m',every:1,dom:10,next:pl(0),m:'bank',auto:0},{id:'R7',c:'gas',a:950,unit:'m',every:1,dom:4,next:pl(-2),m:'cash',auto:0},
+  {id:'R8',c:'health',n:'హెల్త్ ఇన్సూరెన్స్ (3 నెలలకు)',a:5550,unit:'m',every:3,dom:15,next:addM(cm,1)+'-15',m:'bank',auto:0},{id:'R9',c:'life',n:'LIC',a:12000,unit:'y',every:1,dom:20,next:addM(cm,4)+'-20',m:'bank',auto:0},{id:'R10',c:'term',a:1100,unit:'m',every:1,dom:5,next:nm+'-05',m:'bank',auto:1},{id:'R11',c:'subs',n:'YouTube Premium',a:1490,unit:'y',every:1,dom:5,next:addM(cm,7)+'-05',m:'upi',auto:0},{id:'R12',c:'ott',n:'Amazon Prime',a:1499,unit:'y',every:1,dom:12,next:pl(5),m:'upi',auto:0},{id:'R13',c:'mobile',n:'Jio 84 రోజులు',a:859,unit:'d',every:84,dom:1,next:pl(20),m:'upi',auto:0}];
+ D.cfg.lends=[{id:'P1',name:'రమేష్',phone:'',date:addM(cm,-4)+'-05',open:20000,it:'m',rate:1,due:'',note:'బైక్ రిపేర్ కోసం'},{id:'P2',name:'సురేష్',phone:'',date:cm+'-03',open:0,it:'',rate:0,due:pl(25),note:''}];
  D.cfg.goals=[{id:'G1',name:'ఎమర్జెన్సీ ఫండ్',target:300000,start:45000,by:addM(cm,18),ef:1},{id:'G2',name:'పిల్లల చదువు',target:500000,start:60000,by:'2031-06'}];
  D.cfg.annual=[{id:'A1',name:'బైక్ ఇన్సూరెన్స్',amount:2800,month:+addM(cm,1).slice(5)},{id:'A2',name:'సంక్రాంతి పండుగ',amount:8000,month:1},{id:'A3',name:'స్కూల్ అడ్మిషన్ ఫీజు',amount:15000,month:6},{id:'A4',name:'దీపావళి',amount:6000,month:10}];
  const base=[[1,'in','salary',45000,'bank'],[7,'in','shop',4600,'upi'],[14,'in','shop',4200,'cash'],[21,'in','shop',4800,'upi'],[28,'in','shop',4400,'upi'],[20,'in','yt',3200,'bank'],[25,'in','fb',1500,'bank'],
   [3,'out','rent',9000,'bank'],[12,'out','power',1350,'upi'],[12,'out','water',300,'upi'],[9,'out','gas',950,'cash'],[6,'out','wifi',599,'card','C1'],[6,'out','mobile',349,'upi'],
   [2,'out','kirana',4200,'upi'],[16,'out','kirana',2600,'upi'],[4,'out','veg',450,'cash'],[9,'out','veg',380,'cash'],[14,'out','veg',520,'cash'],[19,'out','veg',410,'cash'],[24,'out','veg',470,'cash'],[1,'out','milk',1800,'cash'],[10,'out','school',3500,'bank'],[2,'out','parents',3000,'upi'],[17,'out','med',1200,'upi'],
   [3,'out','outfood',350,'upi'],[8,'out','outfood',420,'card','C1'],[11,'out','outfood',280,'upi'],[15,'out','outfood',650,'card','C1'],[18,'out','outfood',300,'upi'],[26,'out','outfood',390,'upi'],
-  [28,'out','tea',800,'cash'],[11,'out','ott',499,'card','C1'],[23,'out','fun',900,'upi'],[5,'out','health',1850,'bank'],[5,'out','term',1100,'bank'],
+  [28,'out','tea',800,'cash'],[11,'out','ott',499,'card','C1'],[23,'out','fun',900,'upi'],[5,'out','term',1100,'bank'],
   [8,'out','stock',6000,'upi'],[22,'out','stock',3500,'upi'],[5,'out','shoprent',2500,'upi'],[18,'out','ytexp',1200,'card','C1'],[24,'out','fbexp',400,'upi'],
   [5,'out','sip',3000,'bank'],[10,'out','chit',2000,'cash'],[5,'out','emi',8500,'bank',0,'L1'],[10,'out','emi',3200,'bank',0,'L2'],[15,'out','emi',2500,'bank',0,'L3'],
   [7,'out','cardpay',15000,'bank','C1'],[22,'out','cardpay',3000,'upi','C2']];
- const only={[pm]:[[15,'out','clothes',2200,'card','C1'],[12,'out','function',1500,'cash'],[22,'out','outfood',480,'card','C2']],[cm]:[[2,'out','festival',2500,'upi'],[20,'out','clothes',1800,'upi']]};
+ const only={[pm]:[[18,'in','lendback',5000,'upi',0,0,'P1'],[18,'in','lendint',600,'upi',0,0,'P1'],[15,'out','clothes',2200,'card','C1'],[12,'out','function',1500,'cash'],[22,'out','outfood',480,'card','C2']],[cm]:[[3,'out','lent',5000,'cash',0,0,'P2'],[2,'out','festival',2500,'upi'],[20,'out','clothes',1800,'upi']]};
  const fuel={[pm]:400,[cm]:520};
  for(const ym of [pm,cm]){const lim=ym===cm?td:31,arr=[];
   const rows=[...base,...only[ym],...[1,5,9,13,17,21,25,29].map(d=>[d,'out','petrol',fuel[ym],'upi'])];
-  rows.forEach(([d,t,c,a,m,k,l],i)=>{if(d>lim||d>daysIn(ym))return;arr.push({id:'d'+ym+i,t,a,c,d:ym+'-'+pad(d),m,k:k||'',l:l||'',nw:t==='out'&&G[CAT[c].g].k==='exp'?(CAT[c].want?'want':'need'):'',n:'',goal:c==='sip'?'G2':c==='chit'?'G1':''})});
+  rows.forEach(([d,t,c,a,m,k,l,pp],i)=>{if(d>lim||d>daysIn(ym))return;arr.push({id:'d'+ym+i,t,a,c,d:ym+'-'+pad(d),m,k:k||'',l:l||'',nw:t==='out'&&G[CAT[c].g].k==='exp'?(CAT[c].want?'want':'need'):'',n:'',p:pp||'',goal:c==='sip'?'G2':c==='chit'?'G1':''})});
   D.tx[ym]=arr}
  return D;
 }
@@ -381,7 +385,7 @@ function demoData(){
 /* ---------- UI state ---------- */
 const MONEY=['home','list','plan','loans','cards'];
 const VIEWS=[...MONEY,'more','p-notes','p-pass','o-notes','o-pass'];
-const NAVS={money:[['home','హోమ్'],['list','లిస్ట్'],['plan','ప్లాన్'],['loans','లోన్స్'],['cards','కార్డ్స్'],['more','మరిన్ని']],p:[['p-notes','నోట్స్'],['p-pass','పాస్‌వర్డ్స్'],['more','మరిన్ని']],o:[['o-notes','నోట్స్'],['o-pass','పాస్‌వర్డ్స్'],['more','మరిన్ని']]};
+const NAVS={money:[['home','హోమ్'],['list','లిస్ట్'],['plan','ప్లాన్'],['loans','అప్పులు'],['cards','కార్డ్స్'],['more','మరిన్ని']],p:[['p-notes','నోట్స్'],['p-pass','పాస్‌వర్డ్స్'],['more','మరిన్ని']],o:[['o-notes','నోట్స్'],['o-pass','పాస్‌వర్డ్స్'],['more','మరిన్ని']]};
 let view='home',sec='money',month=curYM(),lf={t:'all',q:''},flowRO=null,curSum=null,pendingRender=false;
 function readHash(){const h=location.hash.slice(1);view=VIEWS.includes(h)?h:'home';if(MONEY.includes(view))sec='money';else if(view.startsWith('p-'))sec='p';else if(view.startsWith('o-'))sec='o'}
 function safeRender(){const a=document.activeElement;if(a&&$('#main').contains(a)&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){pendingRender=true;return}pendingRender=false;render()}
@@ -428,7 +432,7 @@ function vHome(){
  <section class="hero">
   <div><h1>${esc(title)}</h1><p class="sub">${esc(per)}</p>
    <div class="stats">${rows.map(([n,v,o,c,up])=>`<div class="st"><span>${n}</span><b class="${c}">${inr(v)}</b><small>${chg(v,o,up)}</small></div>`).join('')}</div>
-   <p class="note">కార్డ్‌లపై బాకీ ${inr(cardsOut)} · లోన్స్ బాకీ ${inr(loansOut)}</p></div>
+   <p class="note">కార్డ్‌లపై బాకీ ${inr(cardsOut)} · లోన్స్ బాకీ ${inr(loansOut)}${lendsDue()>1?` · మీకు రావాల్సిన అప్పులు ${inr(lendsDue())}`:''}</p></div>
   <div class="panel"><h2>మీ డబ్బు ఎటు వెళ్తోంది</h2><div class="fig"><svg id="flow" role="img" aria-label="ఆదాయం నుంచి ఖర్చులకు డబ్బు ప్రవాహం"></svg></div>
    <p class="note">ఎడమ: డబ్బు ఎక్కడి నుంచి వచ్చింది. కుడి: ఎక్కడికి వెళ్లింది. కార్డ్‌తో చేసిన ఖర్చు ఖర్చు రోజునే లెక్కలోకి వస్తుంది; కార్డ్ బిల్ చెల్లింపు మళ్లీ లెక్కించం.</p></div>
  </section>
@@ -440,7 +444,7 @@ function vHome(){
  <section class="grid2">
   <div class="panel"><h2>షాప్ & ఆన్‌లైన్ ఆదాయం: అసలు లాభం</h2>${bizRows.length?`<div class="scroll"><table><thead><tr><th>మూలం</th><th>వచ్చింది</th><th>ఖర్చు</th><th>నికర లాభం</th></tr></thead><tbody>${bizRows.map(([n,i,c])=>`<tr><td>${n}</td><td>${inr(i)}</td><td>${inr(c)}</td><td class="${i-c>=0?'c-grn':'c-red'}"><b>${inr(i-c)}</b></td></tr>`).join('')}</tbody></table></div><p class="note">ఖర్చు = "వ్యాపార ఖర్చులు" గ్రూప్‌లో ఆ మూలానికి వేసిన ఎంట్రీలు.</p>`:'<p class="empty">షాప్ / YouTube / Facebook ఎంట్రీలు వచ్చాక ఇక్కడ నికర లాభం కనిపిస్తుంది.</p>'}</div>
   <div class="panel"><h2>నెల మొత్తం</h2><div class="scroll"><table><tbody>
-   <tr><td>ఆదాయం</td><td class="c-grn">${inr(s.inc)}</td></tr><tr><td>ఖర్చులు</td><td>${inr(s.exp)}</td></tr><tr><td>అవసరం కాని (Want) ఖర్చులు</td><td>${inr(s.want)}</td></tr><tr><td>లోన్ EMIలు</td><td>${inr(s.emi)}</td></tr><tr><td>సేవింగ్స్</td><td class="c-sla">${inr(s.save)}</td></tr><tr><td>కార్డ్ బిల్లులు కట్టింది</td><td>${inr(s.cardpay)}</td></tr><tr><td><b>మిగిలింది</b></td><td><b class="${s.left>=0?'c-grn':'c-red'}">${inr(s.left)}</b></td></tr>
+   <tr><td>ఆదాయం</td><td class="c-grn">${inr(s.inc)}</td></tr><tr><td>ఖర్చులు</td><td>${inr(s.exp)}</td></tr><tr><td>అవసరం కాని (Want) ఖర్చులు</td><td>${inr(s.want)}</td></tr><tr><td>లోన్ EMIలు</td><td>${inr(s.emi)}</td></tr><tr><td>సేవింగ్స్</td><td class="c-sla">${inr(s.save)}</td></tr><tr><td>కార్డ్ బిల్లులు కట్టింది</td><td>${inr(s.cardpay)}</td></tr>${s.lendOut?`<tr><td>అప్పు ఇచ్చింది</td><td>${inr(s.lendOut)}</td></tr>`:''}${s.lendIn?`<tr><td>అప్పు తిరిగి వచ్చింది (అసలు)</td><td class="c-grn">${inr(s.lendIn)}</td></tr>`:''}<tr><td><b>మిగిలింది</b></td><td><b class="${s.left>=0?'c-grn':'c-red'}">${inr(s.left)}</b></td></tr>
   </tbody></table></div></div>
  </section>`;
 }
@@ -489,7 +493,7 @@ function paintList(){
  let h='',last='';
  for(const x of L){if(x.d!==last){last=x.d;const d=new Date(+x.d.slice(0,4),+x.d.slice(5,7)-1,+x.d.slice(8));h+=`<p class="dh">${dLabel(d)}, ${DAYS[d.getDay()]}</p>`}
   const g=x.t==='in'?null:grpOf(x.c);
-  const extra=[x.t==='in'?'ఆదాయం':g.n,MODES[x.m]||'',x.m==='card'||x.c==='cardpay'?(S.cfg.cards.find(c=>c.id===x.k)?.name||''):'',x.c==='emi'?(S.cfg.loans.find(l=>l.id===x.l)?.name||''):'',x.nw==='want'?'Want':'',x.n||''].filter(Boolean).join(' · ');
+  const extra=[x.t==='in'?'ఆదాయం':g.n,MODES[x.m]||'',x.m==='card'||x.c==='cardpay'?(S.cfg.cards.find(c=>c.id===x.k)?.name||''):'',x.c==='emi'?(S.cfg.loans.find(l=>l.id===x.l)?.name||''):'',x.nw==='want'?'Want':'',x.per?(x.per==='life'?'లైఫ్‌టైమ్':perLabel(x.per)+'కి'):'',x.p?((S.cfg.lends||[]).find(l=>l.id===x.p)?.name||''):'',x.n||''].filter(Boolean).join(' · ');
   h+=`<button class="tx" data-act="edit" data-id="${esc(x.id)}"><i class="dot" style="background:${x.t==='in'?'var(--grn)':g.col}"></i><span>${esc(catName(x.c))}<small>${esc(extra)}</small></span><b class="${x.t==='in'?'c-grn':''}">${x.t==='in'?'+':'−'}${inr(x.a)}</b></button>`}
  $('#txl').innerHTML=h;
 }
@@ -516,7 +520,7 @@ function vLoans(){
   <label class="fl">లోన్<select id="xl">${ord.map(d=>`<option value="${esc(d.L.id)}">${esc(d.L.name)} (${num(d.L.rate)}%)</option>`).join('')}</select></label>
   <label class="fl" style="margin-top:10px">నెలకు ఎక్స్‌ట్రా: <b id="xv" style="color:var(--ink)"></b><input type="range" id="xr" min="0" max="20000" step="500" value="2000"></label>
   <div class="calc-out" id="xo"></div></div>
-  <div class="panel"><h2>లోన్స్ తీర్చే పద్ధతి</h2><ul class="tips"><li>అన్ని లోన్స్‌కి EMI సమయానికి కట్టండి. లేట్ అయితే ఫైన్‌తో పాటు CIBIL స్కోర్ తగ్గుతుంది.</li><li>ఎక్స్‌ట్రా డబ్బు ఉంటే ఎక్కువ వడ్డీ ఉన్న లోన్‌కే వేయండి (${esc(ord[0].L.name)}, ${num(ord[0].L.rate)}%). మొత్తం వడ్డీ ఎక్కువ తగ్గుతుంది.</li><li>ఒక లోన్ పూర్తయ్యాక ఆ EMI మొత్తాన్ని తర్వాతి లోన్‌కి జోడించండి.</li><li>ముందస్తు చెల్లింపుకి (prepayment) ఛార్జీలు ఉన్నాయేమో బ్యాంక్‌ని అడగండి.</li></ul></div></section>`:''}`;
+  <div class="panel"><h2>లోన్స్ తీర్చే పద్ధతి</h2><ul class="tips"><li>అన్ని లోన్స్‌కి EMI సమయానికి కట్టండి. లేట్ అయితే ఫైన్‌తో పాటు CIBIL స్కోర్ తగ్గుతుంది.</li><li>ఎక్స్‌ట్రా డబ్బు ఉంటే ఎక్కువ వడ్డీ ఉన్న లోన్‌కే వేయండి (${esc(ord[0].L.name)}, ${num(ord[0].L.rate)}%). మొత్తం వడ్డీ ఎక్కువ తగ్గుతుంది.</li><li>ఒక లోన్ పూర్తయ్యాక ఆ EMI మొత్తాన్ని తర్వాతి లోన్‌కి జోడించండి.</li><li>ముందస్తు చెల్లింపుకి (prepayment) ఛార్జీలు ఉన్నాయేమో బ్యాంక్‌ని అడగండి.</li></ul></div></section>`:''}${lendSection()}`;
 }
 function paintCalc(){const sel=$('#xl'),r=$('#xr');if(!sel)return;
  const up=()=>{const L=S.cfg.loans.find(l=>l.id===sel.value);if(!L)return;const b=loanBal(L),rt=num(L.rate)/1200,e=num(L.emi),x=+r.value;$('#xv').textContent=inr(x);
@@ -594,7 +598,7 @@ function frequent(){const n={};ALL.forEach(x=>{if(x.t==='out'&&grpOf(x.c).k==='e
 
 function openEntry(tx,pre={}){
  const isNew=!tx;
- const st=tx?{...tx}:{id:uid(),t:'out',a:pre.a||'',c:pre.c||'',d:pre.d||defDate(),m:pre.m||(pre.c==='cardpay'?'bank':'upi'),k:pre.k||'',l:pre.l||'',nw:'',n:pre.n||'',rid:pre.rid||'',goal:''};
+ const st=tx?{...tx}:{id:uid(),t:'out',a:pre.a||'',c:pre.c||'',d:pre.d||defDate(),m:pre.m||(pre.c==='cardpay'?'bank':'upi'),k:pre.k||'',l:pre.l||'',nw:'',n:pre.n||'',rid:pre.rid||'',goal:'',p:pre.p||'',per:''};
  if(!tx&&pre.t)st.t=pre.t;if(st.c&&CAT[st.c])st.t=CAT[st.c].t;
  openSheet(`<h2>${isNew?'కొత్త ఎంట్రీ':'ఎంట్రీ మార్చు'}</h2>
  <div class="seg" id="ft"><button type="button" data-t="in">క్రెడిట్ · వచ్చింది</button><button type="button" data-t="out">డెబిట్ · ఖర్చు</button></div>
@@ -614,6 +618,7 @@ function openEntry(tx,pre={}){
   let x='';
   if(st.c==='emi')x=S.cfg.loans.length?`<label class="fl" style="margin-top:12px">ఏ లోన్?<select id="fl"><option value="">ఎంచుకోండి</option>${S.cfg.loans.map(l=>`<option value="${esc(l.id)}" ${st.l===l.id?'selected':''}>${esc(l.name)}</option>`).join('')}</select></label>`:'<p class="err">ముందు "లోన్స్" ట్యాబ్‌లో లోన్ add చేయండి.</p>';
   if(st.c==='cardpay')x=live().length?`<label class="fl" style="margin-top:12px">ఏ కార్డ్ బిల్?<select id="fk"><option value="">ఎంచుకోండి</option>${live().map(c=>`<option value="${esc(c.id)}" ${st.k===c.id?'selected':''}>${esc(c.name)} (బాకీ ${inr(Math.max(0,cardOut(c)))})</option>`).join('')}</select></label>`:'<p class="err">ముందు "కార్డ్స్" ట్యాబ్‌లో కార్డ్ add చేయండి.</p>';
+  x+=lendSel(st);
   if(st.t==='out'&&st.c&&grpOf(st.c).k==='save'&&(S.cfg.goals||[]).length)x+=`<label class="fl" style="margin-top:12px">ఏ గోల్ కోసం? (ఐచ్ఛికం)<select id="fg"><option value="">ఏదీ కాదు</option>${S.cfg.goals.map(g=>`<option value="${esc(g.id)}" ${st.goal===g.id?'selected':''}>${esc(g.name)}</option>`).join('')}</select></label>`;
   $('#fx').innerHTML=x;
   const ms=st.t==='in'||st.c==='cardpay'?['cash','upi','bank']:['cash','upi','bank','card'];if(!ms.includes(st.m))st.m='upi';
@@ -622,14 +627,15 @@ function openEntry(tx,pre={}){
   $('#fm').innerHTML=m;
   const isExp=st.t==='out'&&st.c&&grpOf(st.c).k==='exp';
   if(isExp&&!st.nw)st.nw=CAT[st.c]?.want?'want':'need';
-  $('#fw').innerHTML=isExp?`<p class="lbl">ఈ ఖర్చు…</p><div class="seg"><button type="button" data-w="need" class="${st.nw==='need'?'on':''}">అవసరం (Need)</button><button type="button" data-w="want" class="${st.nw==='want'?'on':''}">కోరిక (Want)</button></div>`:''};
+  $('#fw').innerHTML=(isExp?`<p class="lbl">ఈ ఖర్చు…</p><div class="seg"><button type="button" data-w="need" class="${st.nw==='need'?'on':''}">అవసరం (Need)</button><button type="button" data-w="want" class="${st.nw==='want'?'on':''}">కోరిక (Want)</button></div>`:'')+perHTML(st,isNew&&!st.rid)};
  paintCats();paintRest();
  sh.onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.t&&b.dataset.t!==st.t){st.t=b.dataset.t;st.c='';st.nw='';paintCats();paintRest()}
   else if(b.dataset.c){st.c=b.dataset.c;st.nw='';$$('#fc .chip').forEach(c=>c.classList.toggle('on',c.dataset.c===st.c));if(st.c==='cardpay'){st.m='bank'}paintRest()}
   else if(b.dataset.m){st.m=b.dataset.m;paintRest()}
   else if(b.dataset.w){st.nw=b.dataset.w;paintRest()}};
- sh.onchange=e=>{if(e.target.id==='fg')st.goal=e.target.value;if(e.target.id==='fl')st.l=e.target.value;if(e.target.id==='fk'||e.target.id==='fk2')st.k=e.target.value};
+ sh.oninput=e=>{if(e.target.id==='fa'&&st.per&&st.per!=='life'){const n=$('#fw .note');if(n){const a=num(e.target.value);n.textContent=a>0?`నెలకు సుమారు ${inr(perMonth({a,unit:st.per[0],every:+st.per.slice(1)}))}.`:''}}};
+ sh.onchange=e=>{const tid=e.target.id;if(tid==='fp')st.p=e.target.value;if(tid==='fper'){st.per=e.target.value;paintRest()}if(tid==='frem')st.rem=e.target.checked?1:0;if(tid==='fauto')st.auto=e.target.checked?1:0;if(e.target.id==='fg')st.goal=e.target.value;if(e.target.id==='fl')st.l=e.target.value;if(e.target.id==='fk'||e.target.id==='fk2')st.k=e.target.value};
  $('#fx0').onclick=closeSheet;
  if(!isNew)$('#fdel').onclick=()=>{closeSheet();removeTx(tx);render();toast('ఎంట్రీ తొలగించాం','తిరిగి తీసుకురా',()=>{upsert(tx);render()})};
  $('#fs').onclick=()=>{
@@ -643,12 +649,15 @@ function openEntry(tx,pre={}){
   st.a=Math.round(a*100)/100;st.d=d;st.n=$('#fn').value.trim();
   if(st.c!=='emi')st.l='';
   if(!(st.t==='out'&&grpOf(st.c).k==='save'))st.goal='';
+  if(!['lent','lendback','lendint'].includes(st.c))st.p='';
+  if(['lent','lendback'].includes(st.c)&&!st.p)return err('ఎవరికి / ఎవరి నుంచి అనేది ఎంచుకోండి.');
+  if(!(st.t==='out'&&grpOf(st.c).k==='exp'))st.per='';
   if(st.t==='in'){st.k='';st.nw=''}else if(st.c!=='cardpay'&&st.m!=='card')st.k='';
   if(!(st.t==='out'&&grpOf(st.c).k==='exp'))st.nw='';
-  upsert({...st},tx);closeSheet();
-  if(st.rid){const r=(S.cfg.rec||[]).find(x=>x.id===st.rid),y2=st.d.slice(0,7);if(r&&y2>(r.last||'')){r.last=y2;touch(['cfg'])}}
+  const {rem,auto,...stx}=st;upsert(stx,tx);closeSheet();
+  const extraMsg=afterEntrySave(st,isNew);
   const ym=st.d.slice(0,7);if(ym!==month&&ym<=curYM()){month=ym}
-  render();toast((isNew?'సేవ్ అయింది':'మార్చాం')+(demo?' (డెమో, సేవ్ అవ్వదు)':''));
+  render();toast((isNew?'సేవ్ అయింది':'మార్చాం')+extraMsg+(demo?' (డెమో, సేవ్ అవ్వదు)':''));
  };
  if(isNew)setTimeout(()=>$('#fa')?.focus(),60);
 }
@@ -847,20 +856,37 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
 
 /* ---------- phase 2: plan ---------- */
 const arrOk=a=>Array.isArray(a)?a.filter(x=>x&&typeof x==='object'&&typeof x.id==='string'):[];
+const PERRE=/^(m([1-9]|1[0-2])|y[1-5]|d(28|56|84))$/;
+const PERIODS=[...Array(12)].map((_,i)=>'m'+(i+1)).concat(['d28','d56','d84'],[...Array(5)].map((_,i)=>'y'+(i+1)));
+function perLabel(v){if(v==='life')return 'లైఫ్‌టైమ్';const u=v[0],e=+v.slice(1);return u==='m'?(e===1?'1 నెల':e+' నెలలు'):u==='y'?(e===1?'1 సంవత్సరం':e+' సంవత్సరాలు'):e+' రోజులు'}
+function freqText(r){const e=+r.every||1;return r.unit==='m'&&e===1?'ప్రతి నెల':r.unit==='y'&&e===1?'ప్రతి సంవత్సరం':`ప్రతి ${e} ${r.unit==='m'?'నెలలకు':r.unit==='y'?'సంవత్సరాలకు':'రోజులకు'}`}
+function perMonth(r){const a=num(r.a),e=+r.every||1;return r.unit==='d'?a*30.44/e:r.unit==='y'?a/(12*e):a/e}
+const parseD=s=>new Date(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10));
+function addP(ds,unit,every,dom){const y=+ds.slice(0,4),m=+ds.slice(5,7),d=+ds.slice(8,10);every=+every||1;
+ if(unit==='d')return ymd(new Date(y,m-1,d+every));
+ const ym=addM(`${y}-${pad(m)}`,unit==='y'?12*every:every);return ym+'-'+pad(Math.min(+dom||d,daysIn(ym)))}
+const recNext=r=>addP(r.next,r.unit,r.every,r.dom);
+function migRec(r){if(r.next&&/^\d{4}-\d{2}-\d{2}$/.test(r.next)&&['m','y','d'].includes(r.unit))return r;
+ const ym=curYM(),day=Math.min(Math.max(1,+r.day||1),31);const nym=(r.last||'')>=ym||r.skip===ym?addM(ym,1):ym;
+ const o={...r,unit:'m',every:1,dom:day,next:nym+'-'+pad(Math.min(day,daysIn(nym)))};delete o.day;delete o.last;delete o.skip;return o}
 function normCfg(c){c=c||{};const bud={};if(c.budgets&&typeof c.budgets==='object'&&!Array.isArray(c.budgets))for(const [k,v] of Object.entries(c.budgets))if(/^[gc]:[A-Za-z0-9_-]{1,60}$/.test(k)&&num(v)>0)bud[k]=num(v);
- return clone({custom:arrOk(c.custom),loans:arrOk(c.loans),cards:arrOk(c.cards),rec:arrOk(c.rec),goals:arrOk(c.goals),annual:arrOk(c.annual),budgets:bud})}
+ return clone({custom:arrOk(c.custom),loans:arrOk(c.loans),cards:arrOk(c.cards),rec:arrOk(c.rec).map(migRec),goals:arrOk(c.goals),annual:arrOk(c.annual),lends:arrOk(c.lends),budgets:bud})}
 let ready=false;
 const tdN=()=>+todayS().slice(8);
-function recValid(r){const c=CAT[r.c];if(!c||!(num(r.a)>0))return false;if(r.c==='emi'&&!S.cfg.loans.some(l=>l.id===r.l))return false;if((r.c==='cardpay'||r.m==='card')&&!S.cfg.cards.some(x=>x.id===r.k))return false;return true}
-function mkTx(r,ym,day,id){const c=CAT[r.c],exp=c.t==='out'&&grpOf(r.c).k==='exp';return {id,t:c.t,a:num(r.a),c:r.c,d:ym+'-'+pad(day),m:MODES[r.m]?r.m:'upi',k:r.c==='cardpay'||r.m==='card'?r.k||'':'',l:r.c==='emi'?r.l||'':'',nw:exp?(c.want?'want':'need'):'',n:r.n||'',rid:r.id,goal:''}}
+function recValid(r){const c=CAT[r.c];if(!c||!(num(r.a)>0)||!r.next)return false;if(r.c==='emi'&&!S.cfg.loans.some(l=>l.id===r.l))return false;if((r.c==='cardpay'||r.m==='card')&&!S.cfg.cards.some(x=>x.id===r.k))return false;return true}
+function mkTx(r,ds,id){const c=CAT[r.c],exp=c.t==='out'&&grpOf(r.c).k==='exp';const u=r.unit+(+r.every||1);return {id,t:c.t,a:num(r.a),c:r.c,d:ds,m:MODES[r.m]?r.m:'upi',k:r.c==='cardpay'||r.m==='card'?r.k||'':'',l:r.c==='emi'?r.l||'':'',nw:exp?(c.want?'want':'need'):'',n:r.n||'',rid:r.id,goal:'',per:exp&&u!=='m1'&&PERRE.test(u)?u:''}}
 function runRecurring(){
- if(demo||!ready)return 0;const ym=curYM(),td=tdN();let n=0;const keys=new Set();
- for(const r of S.cfg.rec||[]){if(!r.auto||r.paused||(r.last||'')>=ym||r.skip===ym)continue;const day=Math.min(Math.max(1,+r.day||1),daysIn(ym));if(td<day||!recValid(r))continue;
-  const id='r-'+r.id+'-'+ym,arr=S.tx[ym]=S.tx[ym]||[];if(!arr.some(x=>x.id===id)){arr.push(mkTx(r,ym,day,id));keys.add('m-'+ym);n++}r.last=ym;keys.add('cfg')}
+ if(demo||!ready)return 0;const td=todayS();let n=0;const keys=new Set();
+ for(const r of S.cfg.rec||[]){if(!r.auto||r.paused||!r.next||r.next>td||!recValid(r))continue;let g=0;
+  while(r.next<=td&&g++<36){const id='r-'+r.id+'-'+r.next,ym=r.next.slice(0,7),arr=S.tx[ym]=S.tx[ym]||[];if(!arr.some(x=>x.id===id)){arr.push(mkTx(r,r.next,id));keys.add('m-'+ym);n++}r.next=recNext(r)}keys.add('cfg')}
  if(keys.size)touch([...keys]);return n}
-function recStatus(r){const ym=curYM(),day=Math.min(+r.day||1,daysIn(ym));if(r.paused)return ['ఆపేశారు',''];if((r.last||'')>=ym||mtx(ym).some(x=>x.rid===r.id))return ['ఈ నెల వేశారు','g'];if(r.skip===ym)return ['ఈ నెల వద్దన్నారు',''];if(tdN()<day)return [`${day}వ తేదీన ${r.auto?'ఆటోమేటిక్‌గా వేస్తాం':'గుర్తు చేస్తాం'}`,''];return [r.auto&&recValid(r)?'ఇప్పుడే వేస్తాం':'ఇంకా వేయలేదు','r']}
+function recStatus(r){if(r.paused)return ['ఆపేశారు',''];if(!r.next)return ['',''];const td=todayS(),d=parseD(r.next),yr=r.next.slice(0,4)!==td.slice(0,4)?' '+r.next.slice(0,4):'';
+ if(r.next<=td)return [r.auto&&recValid(r)?'ఇప్పుడే వేస్తాం':`${dLabel(d)}${yr} న రావాల్సింది`,'r'];
+ const dd=daysTo(d);return [`తర్వాత: ${dLabel(d)}${yr} (${dd} రోజుల్లో)${r.auto?' · ఆటో':''}`,dd<=7?'s':'']}
 const pendingRec=()=>(S.cfg.rec||[]).filter(r=>recStatus(r)[1]==='r');
-const recName=r=>catName(r.c)+(r.c==='emi'?' · '+(S.cfg.loans.find(l=>l.id===r.l)?.name||''):r.c==='cardpay'?' · '+(S.cfg.cards.find(c=>c.id===r.k)?.name||''):'');
+const soonRec=()=>(S.cfg.rec||[]).filter(r=>recStatus(r)[1]==='s');
+const recName=r=>(r.n&&CAT[r.c]&&['subs','ott','course','life','health','term'].includes(r.c)?r.n+' · ':'')+catName(r.c)+(r.c==='emi'?' · '+(S.cfg.loans.find(l=>l.id===r.l)?.name||''):r.c==='cardpay'?' · '+(S.cfg.cards.find(c=>c.id===r.k)?.name||''):'');
+const isLong=r=>r.unit==='y'||(r.unit==='m'&&(+r.every||1)>1)||(r.unit==='d'&&(+r.every||1)>45);
 function budgetData(s,ym){const tp=ym===curYM()?tdN()/daysIn(ym):ym<curYM()?1:0;
  return Object.entries(S.cfg.budgets||{}).map(([k,lim])=>{const id=k.slice(2),isG=k[0]==='g';const name=isG?G[id]?.n:CAT[id]?.n;if(!name)return null;const spent=isG?(s.byGroup[id]||0):(s.byCat[id]||0);
   return {k,name,lim,spent,r:spent/lim,col:isG?G[id].col:grpOf(id).col,proj:tp>=.33&&tp<1?spent/tp:0,tp}}).filter(Boolean).sort((a,b)=>b.r-a.r)}
@@ -869,37 +895,58 @@ function avgMonths(n=3){const out={g:{},c:{},tot:0,cnt:0};for(let i=1;i<=n;i++){
  if(!out.cnt){const s=summary(curYM());out.cnt=1;out.tot=s.exp+s.emi;out.g={...s.byGroup};out.c={...s.byCat}}
  for(const k of ['g','c'])for(const x in out[k])out[k][x]/=out.cnt;out.tot/=out.cnt;return out}
 function goalSaved(g){return num(g.start)+ALL.filter(x=>x.goal===g.id).reduce((a,x)=>a+x.a,0)}
-function monthsTo(ym){if(!ym||!/^\d{4}-\d{2}$/.test(ym))return 0;const [a,b]=[curYM(),ym];return (+b.slice(0,4)-+a.slice(0,4))*12+(+b.slice(5)-+a.slice(5))+1}
-function annualNext(a){const m=+a.month||1,cm=+curYM().slice(5),y=+curYM().slice(0,4);const yy=m>=cm?y:y+1;const d=new Date(yy,m-1,1);const mu=(yy-y)*12+(m-cm);return {d,mu,ym:`${yy}-${pad(m)}`}}
-function planExtras(){const ann=(S.cfg.annual||[]).reduce((t,a)=>t+num(a.amount)/12,0);let gl=0;for(const g of S.cfg.goals||[]){const left=num(g.target)-goalSaved(g),m=monthsTo(g.by);if(left>0&&m>0)gl+=left/m}return {ann,gl}}
+function monthsTo(ym){if(!ym||!/^\d{4}-\d{2}$/.test(ym))return 0;const a=curYM();return (+ym.slice(0,4)-+a.slice(0,4))*12+(+ym.slice(5)-+a.slice(5))+1}
+function annualNext(a){const m=+a.month||1,cm=+curYM().slice(5),y=+curYM().slice(0,4);const yy=m>=cm?y:y+1;return {d:new Date(yy,m-1,1),mu:(yy-y)*12+(m-cm)}}
+function planExtras(){const ann=(S.cfg.annual||[]).reduce((t,a)=>t+num(a.amount)/12,0);const rl=(S.cfg.rec||[]).filter(r=>!r.paused&&isLong(r)&&CAT[r.c]&&CAT[r.c].t==='out'&&grpOf(r.c).k==='exp').reduce((t,r)=>t+perMonth(r),0);let gl=0;for(const g of S.cfg.goals||[]){const left=num(g.target)-goalSaved(g),m=monthsTo(g.by);if(left>0&&m>0)gl+=left/m}return {ann:ann+rl,gl}}
 function planInsights(s){const out=[];if(month!==curYM())return out;const left=daysIn(month)-tdN();
  for(const b of budgetData(s,month)){if(b.r>=1)out.push({l:'warn',t:`${b.name} బడ్జెట్ ${inr(b.lim)} దాటింది: ఇప్పటికే ${inr(b.spent)} ఖర్చయింది.`});else if(b.r>=.8)out.push({l:'warn',t:`${b.name} బడ్జెట్‌లో ${pct(b.r)} అయిపోయింది; నెలలో ఇంకా ${left} రోజులున్నాయి, మిగిలింది ${inr(b.lim-b.spent)}.`})}
- const pr=pendingRec();if(pr.length)out.push({l:'info',t:`ఈ నెల ఇంకా వేయాల్సినవి: ${pr.slice(0,4).map(r=>recName(r)+' '+inr(num(r.a))).join(', ')}${pr.length>4?' …':''}`});
+ const pr=pendingRec();if(pr.length)out.push({l:'info',t:`కట్టాల్సినవి / వేయాల్సినవి: ${pr.slice(0,4).map(r=>recName(r)+' '+inr(num(r.a))).join(', ')}${pr.length>4?' …':''}`});
+ for(const r of soonRec())if(isLong(r))out.push({l:'info',t:`${recName(r)} రెన్యువల్ ${inr(num(r.a))}: ${recStatus(r)[0].replace('తర్వాత: ','')}. డబ్బు సిద్ధంగా ఉంచండి.`});
  for(const a of S.cfg.annual||[]){const n=annualNext(a);if(n.mu<=2)out.push({l:n.mu===0?'warn':'info',t:`${a.name} ${inr(num(a.amount))} ${n.mu===0?'ఈ నెలే':MONTHS[n.d.getMonth()]+'లో'} కట్టాలి. ఇప్పటికి సుమారు ${inr(num(a.amount)*(12-n.mu)/12)} పక్కన పెట్టి ఉండాలి.`})}
+ for(const L of S.cfg.lends||[]){const c=lendCalc(L);if(L.due&&L.due<todayS()&&c.P+c.intDue>1)out.push({l:'warn',t:`${L.name} నుంచి ${inr(c.P+c.intDue)} రావాలి; తిరిగి ఇస్తానన్న తేదీ (${dLabel(parseD(L.due))}) దాటింది.`})}
  return out}
+function recRow(r,withBtns){const [st,cl]=recStatus(r),c=CAT[r.c],inn=c&&c.t==='in';
+ return `<div class="rrow"><span><b>${esc(recName(r))}</b><small class="note" style="display:block">${freqText(r)} · ${MODES[r.m]||''}${!(r.unit==='m'&&(+r.every||1)===1)?` · నెలకు సుమారు ${inr(perMonth(r))}`:''} · <span class="${cl==='r'?'c-red':cl==='s'?'c-amb':''}">${esc(st)}</span></small></span><span class="row" style="justify-content:flex-end"><b class="${inn?'c-grn':''}" style="white-space:nowrap">${inn?'+':'−'}${inr(num(r.a))}</b>${cl==='r'||cl==='s'?`<button class="btn sm pri" data-act="rec-add" data-id="${esc(r.id)}">వేయి</button>`:''}${cl==='r'?`<button class="btn sm" data-act="rec-skip" data-id="${esc(r.id)}">ఈసారి వద్దు</button>`:''}${withBtns?`<button class="btn sm" data-act="rec-edit" data-id="${esc(r.id)}">మార్చు</button>`:''}</span></div>`}
 function vPlan(){
  const s=summary(month),B=budgetData(s,month),bl=B.reduce((t,b)=>t+b.lim,0),bs=B.reduce((t,b)=>t+b.spent,0),px=planExtras();
- const recs=S.cfg.rec||[],goals=S.cfg.goals||[],ann=S.cfg.annual||[];
+ const recs=(S.cfg.rec||[]).slice().sort((a,b)=>(a.paused?1:0)-(b.paused?1:0)||String(a.next).localeCompare(String(b.next))),goals=S.cfg.goals||[],ann=S.cfg.annual||[];
  const title=B.length?`${mShort(month)}${ZW} బడ్జెట్: ${inr(bl)}లో ${inr(bs)} ఖర్చు`:'నెల ప్లాన్';
- const recRows=recs.length?recs.slice().sort((a,b)=>(+a.day||0)-(+b.day||0)).map(r=>{const [st,cl]=recStatus(r),c=CAT[r.c];return `<div class="rrow"><span><b>${esc(recName(r))}</b><small class="note" style="display:block">ప్రతి నెల ${+r.day||1}వ తేదీ · ${MODES[r.m]||''}${r.auto?' · ఆటో':''} · <span class="${cl==='g'?'c-grn':cl==='r'?'c-red':''}">${st}</span></small></span><span class="row" style="justify-content:flex-end"><b class="${c&&c.t==='in'?'c-grn':''}" style="white-space:nowrap">${c&&c.t==='in'?'+':'−'}${inr(num(r.a))}</b>${cl==='r'?`<button class="btn sm pri" data-act="rec-add" data-id="${esc(r.id)}">వేయి</button><button class="btn sm" data-act="rec-skip" data-id="${esc(r.id)}">ఈ నెల వద్దు</button>`:''}<button class="btn sm" data-act="rec-edit" data-id="${esc(r.id)}">మార్చు</button></span></div>`}).join(''):'<p class="empty">ఇంకా లేవు. రెంట్, EMIలు, SIP, రీఛార్జ్, శాలరీ లాంటివి ఒక్కసారి add చేస్తే ప్రతి నెలా ఆటోమేటిక్‌గా వస్తాయి.</p>';
+ const recRows=recs.length?recs.map(r=>recRow(r,1)).join(''):'<p class="empty">ఇంకా లేవు. శాలరీ, రెంట్, EMIలు, SIP, ఇన్సూరెన్స్ ప్రీమియం, రీఛార్జ్ (84 రోజులు), YouTube Premium (సంవత్సరం) లాంటివి ఒక్కసారి add చేస్తే గుర్తు చేస్తాం లేదా ఆటోమేటిక్‌గా వేస్తాం.</p>';
  const goalCards=goals.map(g=>{const sv=goalSaved(g),t=num(g.target),p=t?Math.min(1,sv/t):0,m=monthsTo(g.by),left=Math.max(0,t-sv);return `<div class="brow"><div class="bh"><span><b>${esc(g.name)}</b></span><b>${inr(sv)} / ${inr(t)}</b></div><div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div><small>${p>=1?'గోల్ చేరుకున్నారు!':`ఇంకా ${inr(left)}`}${g.by&&left>0?(m>0?` · ${mName(g.by)} లోపు చేరాలంటే నెలకు ${inr(left/m)}`:' · టార్గెట్ తేదీ దాటింది'):''} <button class="btn sm" style="margin-left:6px" data-act="goal-edit" data-id="${esc(g.id)}">మార్చు</button></small></div>`}).join('')||'<p class="empty">ఇంకా గోల్స్ లేవు. ముందు ఎమర్జెన్సీ ఫండ్‌తో మొదలుపెట్టండి.</p>';
- const annRows=ann.length?`<div class="scroll"><table><thead><tr><th>ఖర్చు</th><th>మొత్తం</th><th>ఎప్పుడు</th><th>నెలకు</th><th></th></tr></thead><tbody>${ann.slice().sort((a,b)=>annualNext(a).mu-annualNext(b).mu).map(a=>{const n=annualNext(a);return `<tr><td>${esc(a.name)}</td><td>${inr(num(a.amount))}</td><td class="${n.mu<=1?'c-red':''}">${MONTHS[n.d.getMonth()]}${n.mu===0?' (ఈ నెల)':` (${n.mu} నెలల్లో)`}</td><td>${inr(num(a.amount)/12)}</td><td><button class="btn sm" data-act="ann-edit" data-id="${esc(a.id)}">మార్చు</button></td></tr>`}).join('')}</tbody></table></div>`:'<p class="empty">ఇంకా లేవు. ఇన్సూరెన్స్ ప్రీమియం, స్కూల్ అడ్మిషన్ ఫీజు, బైక్ ఇన్సూరెన్స్, పెద్ద పండుగలు లాంటివి add చేయండి.</p>';
+ const annRows=ann.length?`<div class="scroll"><table><thead><tr><th>ఖర్చు</th><th>మొత్తం</th><th>ఎప్పుడు</th><th>నెలకు</th><th></th></tr></thead><tbody>${ann.slice().sort((a,b)=>annualNext(a).mu-annualNext(b).mu).map(a=>{const n=annualNext(a);return `<tr><td>${esc(a.name)}</td><td>${inr(num(a.amount))}</td><td class="${n.mu<=1?'c-red':''}">${MONTHS[n.d.getMonth()]}${n.mu===0?' (ఈ నెల)':` (${n.mu} నెలల్లో)`}</td><td>${inr(num(a.amount)/12)}</td><td><button class="btn sm" data-act="ann-edit" data-id="${esc(a.id)}">మార్చు</button></td></tr>`}).join('')}</tbody></table></div>`:'<p class="empty">ఇంకా లేవు. పెద్ద పండుగలు, స్కూల్ అడ్మిషన్ లాంటి తేదీ కచ్చితంగా లేని సంవత్సర ఖర్చులు ఇక్కడ పెట్టండి.</p>';
  const hasEF=goals.some(g=>g.ef);
- return `<h1>${esc(title)}</h1><p class="sub">${px.ann||px.gl?`నెలకు పక్కన పెట్టాల్సింది: సంవత్సర ఖర్చులకు <b>${inr(px.ann)}</b>${px.gl?` + గోల్స్‌కి <b>${inr(px.gl)}</b>`:''}. శాలరీ రాగానే ఇది ముందు వేరే అకౌంట్‌కి పంపండి.`:'బడ్జెట్, ప్రతి నెలా వచ్చేవి, గోల్స్, సంవత్సర ఖర్చులు అన్నీ ఇక్కడ.'}</p>
+ return `<h1>${esc(title)}</h1><p class="sub">${px.ann||px.gl?`నెలకు పక్కన పెట్టాల్సింది: పెద్ద బిల్లులు / రెన్యువల్స్‌కి <b>${inr(px.ann)}</b>${px.gl?` + గోల్స్‌కి <b>${inr(px.gl)}</b>`:''}. శాలరీ రాగానే ఇది ముందు వేరే అకౌంట్‌కి పంపండి.`:'బడ్జెట్, రిపీట్ అయ్యే బిల్లులు, గోల్స్, సంవత్సర ఖర్చులు అన్నీ ఇక్కడ.'}</p>
  <section class="grid2"><div class="panel"><div class="row" style="justify-content:space-between"><h2>బడ్జెట్ (${esc(mShort(month))})</h2><button class="btn sm pri" data-act="bud-edit">${B.length?'మార్చు':'బడ్జెట్ సెట్ చేయి'}</button></div>${B.length?budgetHTML(B):'<p class="empty">ప్రతి గ్రూప్‌కి నెల లిమిట్ పెడితే 80% దాటగానే, 100% దాటగానే హెచ్చరిక వస్తుంది. "బడ్జెట్ సెట్ చేయి" లో గత నెలల సగటుతో ఒక్క నొక్కుతో నింపొచ్చు.</p>'}${B.length?'<p class="note">నిలువు గీత = నెలలో ఇప్పటికి గడిచిన రోజులు. బార్ దాని కంటే ముందుంటే వేగంగా ఖర్చవుతోంది.</p>':''}</div>
- <div class="panel"><div class="row" style="justify-content:space-between"><h2>ప్రతి నెల వచ్చేవి</h2><button class="btn sm pri" data-act="rec-edit">+ add చేయి</button></div>${recRows}<p class="note">"ఆటో" అయితే తేదీ రాగానే యాప్ ఓపెన్ చేసినప్పుడు ఎంట్రీ దానంతటదే పడుతుంది. మిగతావి గుర్తు చేస్తాం.</p></div></section>
+ <div class="panel"><div class="row" style="justify-content:space-between"><h2>రిపీట్ అయ్యేవి (బిల్లులు, సబ్‌స్క్రిప్షన్స్)</h2><button class="btn sm pri" data-act="rec-edit">+ add చేయి</button></div>${recRows}<p class="note">ప్రతి నెల, 2–12 నెలలకు, 28/56/84 రోజులకు, 1–5 సంవత్సరాలకు ఒకసారి. "ఆటో" అయితే తేదీ రాగానే యాప్ ఓపెన్ చేసినప్పుడు ఎంట్రీ దానంతటదే పడుతుంది; మిగతావి గుర్తు చేస్తాం.</p></div></section>
  <section class="grid2"><div class="panel"><div class="row" style="justify-content:space-between"><h2>గోల్స్</h2><span class="row">${hasEF?'':'<button class="btn sm" data-act="goal-ef">ఎమర్జెన్సీ ఫండ్</button>'}<button class="btn sm pri" data-act="goal-edit">+ గోల్</button></span></div>${goalCards}<p class="note">సేవింగ్స్ ఎంట్రీ వేసేటప్పుడు "ఏ గోల్ కోసం?" ఎంచుకుంటే ఇక్కడ లెక్క పెరుగుతుంది.</p></div>
- <div class="panel"><div class="row" style="justify-content:space-between"><h2>సంవత్సర ఖర్చులు</h2><button class="btn sm pri" data-act="ann-edit">+ add చేయి</button></div>${annRows}${ann.length?`<p class="note">వీటికి ప్రతి నెల మొత్తం ${inr(px.ann)} పక్కన పెడితే, ఆ నెల వచ్చినప్పుడు ఇబ్బంది ఉండదు.</p>`:''}</div></section>`;
+ <div class="panel"><div class="row" style="justify-content:space-between"><h2>ఇతర సంవత్సర ఖర్చులు</h2><button class="btn sm pri" data-act="ann-edit">+ add చేయి</button></div>${annRows}<p class="note">ఇన్సూరెన్స్, సబ్‌స్క్రిప్షన్ల లాంటి కచ్చితమైన తేదీ ఉన్నవి "రిపీట్ అయ్యేవి" లో పెట్టండి. ఇక్కడ పెట్టినవి మళ్లీ అక్కడ పెట్టకండి, లేకపోతే రెండుసార్లు లెక్కిస్తాం.</p></div></section>`;
 }
 function homePlanPanels(s){
  if(month!==curYM()&&!Object.keys(S.cfg.budgets||{}).length)return '';
- const B=budgetData(s,month),pr=month===curYM()?pendingRec():[],soon=(S.cfg.annual||[]).filter(a=>annualNext(a).mu<=2);
+ const B=budgetData(s,month),pr=month===curYM()?pendingRec():[],sn=month===curYM()?soonRec():[],soon=(S.cfg.annual||[]).filter(a=>annualNext(a).mu<=2);
  return `<section class="grid2"><div class="panel"><div class="row" style="justify-content:space-between"><h2>బడ్జెట్</h2><a class="btn sm lnk" href="#plan">${B.length?'అన్నీ చూడు':'సెట్ చేయి'}</a></div>${B.length?budgetHTML(B,5):'<p class="empty">ఇంకా బడ్జెట్ పెట్టలేదు. "ప్లాన్" లో గత నెలల సగటుతో ఒక్క నొక్కుతో పెట్టొచ్చు.</p>'}</div>
- <div class="panel"><h2>ఈ నెల రావాల్సినవి</h2>${pr.length?pr.map(r=>`<div class="rrow"><span>${esc(recName(r))}<small class="note" style="display:block">${+r.day||1}వ తేదీ</small></span><span class="row"><b style="white-space:nowrap">${inr(num(r.a))}</b><button class="btn sm pri" data-act="rec-add" data-id="${esc(r.id)}">వేయి</button></span></div>`).join(''):'<p class="note">ప్రతి నెల వచ్చే ఎంట్రీలన్నీ వేశారు లేదా తేదీ ఇంకా రాలేదు.</p>'}
+ <div class="panel"><h2>కట్టాల్సినవి / రావాల్సినవి</h2>${pr.length||sn.length?[...pr,...sn].map(r=>recRow(r,0)).join(''):'<p class="note">ఇప్పుడు వేయాల్సినవి ఏమీ లేవు. రాబోయే 7 రోజుల్లో వచ్చేవి ఇక్కడ కనిపిస్తాయి.</p>'}
  ${soon.length?`<h2 style="margin-top:16px">త్వరలో సంవత్సర ఖర్చులు</h2>${soon.map(a=>{const n=annualNext(a);return `<div class="rrow"><span>${esc(a.name)}<small class="note" style="display:block">${MONTHS[n.d.getMonth()]}${n.mu===0?' (ఈ నెల)':''}</small></span><b>${inr(num(a.amount))}</b></div>`}).join('')}`:''}</div></section>`}
 
+/* entry-form helpers */
+function perHTML(st,canRemind){
+ const ok=st.t==='out'&&st.c&&grpOf(st.c).k==='exp';if(!ok)return '';
+ let h=`<label class="fl" style="margin-top:12px">ఇది ఎంత కాలానికి? (సబ్‌స్క్రిప్షన్, రీఛార్జ్, ఇన్సూరెన్స్, కోర్స్…)<select id="fper"><option value="">ఈ ఒక్కసారి ఖర్చు</option>${PERIODS.map(v=>`<option value="${v}" ${st.per===v?'selected':''}>${perLabel(v)}</option>`).join('')}<option value="life" ${st.per==='life'?'selected':''}>లైఫ్‌టైమ్ (మళ్లీ కట్టక్కర్లేదు)</option></select></label>`;
+ if(st.per&&st.per!=='life'){const a=num($('#fa')?.value),r={a,unit:st.per[0],every:+st.per.slice(1)};
+  h+=`<p class="note" style="margin:6px 0 0">${a>0?`నెలకు సుమారు ${inr(perMonth(r))}. `:''}${canRemind?'':''}</p>`;
+  if(canRemind)h+=`<label class="chk" style="display:flex;gap:10px;align-items:flex-start;margin-top:8px"><input type="checkbox" id="frem" ${st.rem!==0?'checked':''} style="width:20px;height:20px;margin-top:3px"><span>రెన్యూ తేదీకి గుర్తు చేయి (ప్లాన్ → రిపీట్ అయ్యేవి లో చేరుతుంది)</span></label><label class="chk" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="fauto" ${st.auto?'checked':''} style="width:20px;height:20px;margin-top:3px"><span>రెన్యూ రోజున ఆటోమేటిక్‌గా ఎంట్రీ వేయి</span></label>`}
+ else if(st.per==='life')h+=`<p class="note" style="margin:6px 0 0">లైఫ్‌టైమ్‌గా గుర్తు పెడతాం; రెన్యువల్ ఉండదు.</p>`;
+ return h}
+function lendSel(st){if(!['lent','lendback','lendint'].includes(st.c))return '';const Ls=S.cfg.lends||[];
+ return Ls.length?`<label class="fl" style="margin-top:12px">${st.c==='lent'?'ఎవరికి ఇచ్చారు?':'ఎవరి నుంచి వచ్చింది?'}<select id="fp"><option value="">ఎంచుకోండి</option>${Ls.map(l=>`<option value="${esc(l.id)}" ${st.p===l.id?'selected':''}>${esc(l.name)}</option>`).join('')}</select></label>`:'<p class="err">ముందు "అప్పులు" ట్యాబ్‌లో "+ అప్పు ఇచ్చాను" తో వ్యక్తిని add చేయండి.</p>'}
+function afterEntrySave(st,isNew){
+ let msg='';
+ if(st.rid){const r=(S.cfg.rec||[]).find(x=>x.id===st.rid);if(r&&r.next){let g=0;r.next=recNext(r);while(r.next<=st.d&&g++<60)r.next=recNext(r);touch(['cfg'])}}
+ else if(isNew&&st.per&&st.per!=='life'&&st.rem!==0){const unit=st.per[0],every=+st.per.slice(1);const r={id:uid(),c:st.c,a:st.a,m:st.m,k:st.m==='card'?st.k:'',l:'',n:st.n||'',unit,every,dom:+st.d.slice(8),auto:st.auto?1:0};r.next=addP(st.d,unit,every,r.dom);S.cfg.rec=S.cfg.rec||[];S.cfg.rec.push(r);touch(['cfg']);msg=` · తర్వాతి రెన్యూ ${dLabel(parseD(r.next))} ${r.next.slice(0,4)} ప్లాన్‌లో చేరింది`}
+ return msg}
+
 /* plan sheets */
-function catOptions(sel,withIn=true){return (withIn?`<optgroup label="ఆదాయం">${incCats().map(c=>`<option value="${esc(c.id)}" ${c.id===sel?'selected':''}>${esc(c.n)}</option>`).join('')}</optgroup>`:'')+GROUPS.map(g=>`<optgroup label="${esc(g.n)}">${catsOf(g.id).map(c=>`<option value="${esc(c.id)}" ${c.id===sel?'selected':''}>${esc(c.n)}</option>`).join('')}</optgroup>`).join('')}
+function catOptions(sel,withIn=true){return (withIn?`<optgroup label="ఆదాయం">${incCats().map(c=>`<option value="${esc(c.id)}" ${c.id===sel?'selected':''}>${esc(c.n)}</option>`).join('')}</optgroup>`:'')+GROUPS.filter(g=>g.k!=='lend').map(g=>`<optgroup label="${esc(g.n)}">${catsOf(g.id).map(c=>`<option value="${esc(c.id)}" ${c.id===sel?'selected':''}>${esc(c.n)}</option>`).join('')}</optgroup>`).join('')}
 function openBudget(){
  const bud=S.cfg.budgets||{},expG=GROUPS.filter(g=>g.k==='exp'),catKeys=Object.keys(bud).filter(k=>k[0]==='c');
  openSheet(`<h2>నెల బడ్జెట్</h2><p class="note">ఖాళీగా వదిలిన గ్రూప్‌కి బడ్జెట్ ఉండదు. ప్రతి నెలకీ ఇదే బడ్జెట్ వర్తిస్తుంది.</p>
@@ -914,27 +961,33 @@ function openBudget(){
  $('#bcadd').onclick=()=>{const c=$('#bcsel').value;if(!c||$(`.bin[data-k="c:${c}"]`,sh))return;$('#bcats').insertAdjacentHTML('beforeend',`<label class="fl">${esc(catName(c))}<input class="bin" data-k="c:${esc(c)}" inputmode="decimal" placeholder="నెల లిమిట్"></label>`);$(`.bin[data-k="c:${c}"]`,sh).focus()};
  $('#bsave').onclick=()=>{const nb={};$$('.bin',sh).forEach(i=>{const v=num(i.value);if(v>0)nb[i.dataset.k]=v});S.cfg.budgets=nb;touch(['cfg']);closeSheet();render();toast('బడ్జెట్ సేవ్ అయింది')}}
 function openRec(id){
- const r=(S.cfg.rec||[]).find(x=>x.id===id),v=r||{c:'rent',day:1,m:'bank',auto:1};
- const loans=S.cfg.loans,cards=S.cfg.cards.filter(c=>c.st!=='closed');
- openSheet(`<h2>${r?'మార్చు':'ప్రతి నెల వచ్చే ఎంట్రీ'}</h2><div class="form">
+ const r=(S.cfg.rec||[]).find(x=>x.id===id),v=r||{c:'rent',m:'bank',auto:1,unit:'m',every:1,next:todayS()};
+ const per=v.unit+(+v.every||1),loans=S.cfg.loans,cards=S.cfg.cards.filter(c=>c.st!=='closed');
+ openSheet(`<h2>${r?'మార్చు':'రిపీట్ అయ్యే బిల్ / సబ్‌స్క్రిప్షన్ / ఆదాయం'}</h2><div class="form">
  <label class="fl full">ఏమిటి?<select id="rc">${catOptions(v.c)}</select></label>
  <label class="fl" id="rlw">ఏ లోన్?<select id="rl"><option value="">ఎంచుకోండి</option>${loans.map(l=>`<option value="${esc(l.id)}" ${v.l===l.id?'selected':''}>${esc(l.name)}</option>`).join('')}</select></label>
- ${fld('ra','అమౌంట్ (₹)',v.a,'text','inputmode="decimal"')}${fld('rd','ప్రతి నెల ఎన్నో తేదీ',v.day,'number','min="1" max="31"')}
+ ${fld('rn','పేరు / నోట్ (ఉదా: YouTube Premium, Jio 84 రోజులు)',v.n,'text','maxlength="80"')}
+ ${fld('ra','అమౌంట్ (₹)',v.a,'text','inputmode="decimal"')}
+ <label class="fl">ఎంత కాలానికి ఒకసారి?<select id="rf">${PERIODS.map(p=>`<option value="${p}" ${per===p?'selected':''}>${p==='m1'?'ప్రతి నెల':p==='y1'?'ప్రతి సంవత్సరం':'ప్రతి '+perLabel(p)+'కి'}</option>`).join('')}</select></label>
+ ${fld('rnx',r?'తర్వాత ఎప్పుడు కట్టాలి / రావాలి':'మొదటిసారి / తర్వాతి తేదీ',v.next,'date')}
  <label class="fl">ఎలా<select id="rm">${Object.entries(MODES).map(([k,n])=>`<option value="${k}" ${v.m===k?'selected':''}>${n}</option>`).join('')}</select></label>
  <label class="fl" id="rkw">ఏ కార్డ్?<select id="rk"><option value="">ఎంచుకోండి</option>${cards.map(c=>`<option value="${esc(c.id)}" ${v.k===c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select></label>
- ${fld('rn','నోట్ (ఐచ్ఛికం)',v.n,'text','maxlength="80"')}
- <label class="chk full" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="rauto" ${v.auto?'checked':''} style="width:20px;height:20px;margin-top:3px"><span>తేదీ రాగానే ఆటోమేటిక్‌గా ఎంట్రీ వేయి (అమౌంట్ ప్రతి నెలా ఒకటే అయితే). లేకపోతే గుర్తు చేస్తాం, మీరు "వేయి" నొక్కాలి.</span></label>
+ <p class="note full" id="rpm"></p>
+ <label class="chk full" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="rauto" ${v.auto?'checked':''} style="width:20px;height:20px;margin-top:3px"><span>తేదీ రాగానే ఆటోమేటిక్‌గా ఎంట్రీ వేయి (అమౌంట్ ప్రతిసారీ ఒకటే అయితే). లేకపోతే గుర్తు చేస్తాం, మీరు "వేయి" నొక్కాలి.</span></label>
  ${r?`<label class="chk full" style="display:flex;gap:10px"><input type="checkbox" id="rpause" ${r.paused?'checked':''} style="width:20px;height:20px"><span>కొంతకాలం ఆపేయి</span></label>`:''}</div>
  <p class="err" id="rerr"></p><div class="acts"><button class="btn pri" id="rsave">సేవ్</button>${r?'<button class="btn danger" id="rdel">తొలగించు</button>':''}<button class="btn" id="rcan">రద్దు</button></div>`);
- const vis=()=>{const c=$('#rc').value;$('#rlw').hidden=c!=='emi';$('#rkw').hidden=!(c==='cardpay'||$('#rm').value==='card');if(CAT[c]?.t==='in'&&$('#rm').value==='card')$('#rm').value='bank';if(c==='cardpay'&&$('#rm').value==='card')$('#rm').value='bank'};vis();
- $('#rc').onchange=()=>{vis();if(!$('#ra').value){const L=S.cfg.loans.find(l=>l.id===$('#rl').value);if(L&&$('#rc').value==='emi')$('#ra').value=num(L.emi)}};$('#rm').onchange=vis;$('#rl').onchange=()=>{const L=S.cfg.loans.find(l=>l.id===$('#rl').value);if(L&&!$('#ra').value)$('#ra').value=num(L.emi);if(L&&!$('#rd').value)$('#rd').value=L.day};
+ const vis=()=>{const c=$('#rc').value;$('#rlw').hidden=c!=='emi';if((CAT[c]?.t==='in'||c==='cardpay')&&$('#rm').value==='card')$('#rm').value='bank';$('#rkw').hidden=!(c==='cardpay'||$('#rm').value==='card');
+  const f=$('#rf').value,a=num($('#ra').value);$('#rpm').textContent=a>0&&f!=='m1'?`నెలకు సుమారు ${inr(perMonth({a,unit:f[0],every:+f.slice(1)}))}`:''};vis();
+ $('#rc').onchange=vis;$('#rm').onchange=vis;$('#rf').onchange=vis;$('#ra').oninput=vis;
+ $('#rl').onchange=()=>{const L=S.cfg.loans.find(l=>l.id===$('#rl').value);if(L&&!$('#ra').value)$('#ra').value=num(L.emi);vis()};
  $('#rcan').onclick=closeSheet;
- if(r)$('#rdel').onclick=()=>confirmSheet('తొలగించాలా?',`"${recName(r)}" ఇక ప్రతి నెలా రాదు. ఇప్పటికే వేసిన ఎంట్రీలు అలాగే ఉంటాయి.`,'తొలగించు',()=>{S.cfg.rec=S.cfg.rec.filter(x=>x.id!==r.id);touch(['cfg']);render()});
- $('#rsave').onclick=()=>{const c=$('#rc').value,e=t=>{$('#rerr').textContent=t};const o={id:r?r.id:uid(),c,a:num($('#ra').value),day:Math.min(31,Math.max(1,parseInt($('#rd').value)||0)),m:$('#rm').value,l:c==='emi'?$('#rl').value:'',k:(c==='cardpay'||$('#rm').value==='card')?$('#rk').value:'',n:$('#rn').value.trim(),auto:$('#rauto').checked?1:0,paused:r&&$('#rpause')?.checked?1:0,last:r?r.last||'':'',skip:r?r.skip||'':''};
+ if(r)$('#rdel').onclick=()=>confirmSheet('తొలగించాలా?',`"${recName(r)}" ఇక రిపీట్ అవ్వదు. ఇప్పటికే వేసిన ఎంట్రీలు అలాగే ఉంటాయి.`,'తొలగించు',()=>{S.cfg.rec=S.cfg.rec.filter(x=>x.id!==r.id);touch(['cfg']);render()});
+ $('#rsave').onclick=()=>{const c=$('#rc').value,f=$('#rf').value,nx=$('#rnx').value,e=t=>{$('#rerr').textContent=t};
+  const o={id:r?r.id:uid(),c,a:num($('#ra').value),unit:f[0],every:+f.slice(1),next:nx,dom:+nx.slice(8),m:$('#rm').value,l:c==='emi'?$('#rl').value:'',k:(c==='cardpay'||$('#rm').value==='card')?$('#rk').value:'',n:$('#rn').value.trim(),auto:$('#rauto').checked?1:0,paused:r&&$('#rpause')?.checked?1:0};
   if(CAT[c]?.t==='in'||c==='cardpay'){if(o.m==='card')o.m='bank'}
-  if(!(o.a>0))return e('అమౌంట్ ఇవ్వండి.');if(!parseInt($('#rd').value))return e('తేదీ ఇవ్వండి.');if(c==='emi'&&!o.l)return e('ఏ లోన్ అనేది ఎంచుకోండి.');if((c==='cardpay'||o.m==='card')&&!o.k)return e('ఏ కార్డ్ అనేది ఎంచుకోండి.');
-  if(!r){const ym=curYM();o.last=mtx(ym).some(x=>x.c===o.c&&Math.abs(x.a-o.a)<1&&(o.c!=='emi'||x.l===o.l))?ym:addM(ym,-1)}
-  S.cfg.rec=S.cfg.rec||[];if(r)Object.assign(r,o);else S.cfg.rec.push(o);touch(['cfg']);closeSheet();render();toast(o.last===curYM()&&!r?'సేవ్ అయింది. ఈ నెల ఎంట్రీ ఇప్పటికే ఉంది, వచ్చే నెల నుంచి వస్తుంది.':'సేవ్ అయింది')}}
+  if(!(o.a>0))return e('అమౌంట్ ఇవ్వండి.');if(!/^\d{4}-\d{2}-\d{2}$/.test(nx))return e('తేదీ ఇవ్వండి.');if(c==='emi'&&!o.l)return e('ఏ లోన్ అనేది ఎంచుకోండి.');if((c==='cardpay'||o.m==='card')&&!o.k)return e('ఏ కార్డ్ అనేది ఎంచుకోండి.');
+  let note='';if(!r&&o.next<=todayS()&&mtx(o.next.slice(0,7)).some(x=>x.c===o.c&&Math.abs(x.a-o.a)<1&&(o.c!=='emi'||x.l===o.l))){o.next=recNext(o);note=' ఈసారి ఎంట్రీ ఇప్పటికే ఉంది, తర్వాతి నుంచి వస్తుంది.'}
+  S.cfg.rec=S.cfg.rec||[];if(r)Object.assign(r,o);else S.cfg.rec.push(o);touch(['cfg']);closeSheet();render();toast('సేవ్ అయింది.'+note)}}
 function openGoal(id,preset){
  const g=(S.cfg.goals||[]).find(x=>x.id===id),v=g||preset||{};
  openSheet(`<h2>${g?'గోల్ మార్చు':'కొత్త గోల్'}</h2>${v.ef?'<p class="note">ఎమర్జెన్సీ ఫండ్ = ఉద్యోగం పోయినా, హాస్పిటల్ ఖర్చు వచ్చినా 6 నెలలు గడిచేంత డబ్బు. మీ గత నెలల ఖర్చు + EMIల సగటుతో లెక్కించాం. FD / సేవింగ్స్ అకౌంట్ లాంటి వెంటనే తీయగలిగే చోట ఉంచండి.</p>':''}<div class="form">
@@ -949,22 +1002,94 @@ function openGoal(id,preset){
 function openAnnual(id){
  const a=(S.cfg.annual||[]).find(x=>x.id===id),v=a||{month:+curYM().slice(5)};
  openSheet(`<h2>${a?'మార్చు':'సంవత్సరానికి ఒకసారి వచ్చే ఖర్చు'}</h2><div class="form">
- ${fld('an','ఏమిటి',v.name,'text','maxlength="60" placeholder="ఉదా: బైక్ ఇన్సూరెన్స్, స్కూల్ అడ్మిషన్"')}${fld('aa','మొత్తం (₹)',v.amount,'text','inputmode="decimal"')}
- <label class="fl">ఏ నెలలో కట్టాలి<select id="am">${MONTHS.map((m,i)=>`<option value="${i+1}" ${+v.month===i+1?'selected':''}>${m}</option>`).join('')}</select></label></div>
+ ${fld('an','ఏమిటి',v.name,'text','maxlength="60" placeholder="ఉదా: సంక్రాంతి, స్కూల్ అడ్మిషన్"')}${fld('aa','మొత్తం (₹)',v.amount,'text','inputmode="decimal"')}
+ <label class="fl">ఏ నెలలో<select id="am">${MONTHS.map((m,i)=>`<option value="${i+1}" ${+v.month===i+1?'selected':''}>${m}</option>`).join('')}</select></label></div>
  <p class="note">యాప్ దీన్ని 12తో భాగించి, ప్రతి నెల ఎంత పక్కన పెట్టాలో చెబుతుంది. ఆ నెల దగ్గరపడితే హోమ్‌లో గుర్తు చేస్తుంది.</p>
  <p class="err" id="aerr"></p><div class="acts"><button class="btn pri" id="asave">సేవ్</button>${a?'<button class="btn danger" id="adel">తొలగించు</button>':''}<button class="btn" id="acan">రద్దు</button></div>`);
  $('#acan').onclick=closeSheet;
  if(a)$('#adel').onclick=()=>confirmSheet('తొలగించాలా?',`"${a.name}" తొలగిపోతుంది.`,'తొలగించు',()=>{S.cfg.annual=S.cfg.annual.filter(x=>x.id!==a.id);touch(['cfg']);render()});
  $('#asave').onclick=()=>{const o={id:a?a.id:uid(),name:$('#an').value.trim(),amount:num($('#aa').value),month:+$('#am').value};if(!o.name)return $('#aerr').textContent='పేరు ఇవ్వండి.';if(!(o.amount>0))return $('#aerr').textContent='మొత్తం ఇవ్వండి.';
   S.cfg.annual=S.cfg.annual||[];if(a)Object.assign(a,o);else S.cfg.annual.push(o);touch(['cfg']);closeSheet();render();toast('సేవ్ అయింది')}}
+
+/* ---------- money lent (అప్పులు ఇచ్చింది) ---------- */
+const dayDiff=(a,b)=>Math.max(0,Math.round((parseD(b)-parseD(a))/864e5));
+function lendCalc(L){
+ const ev=[];if(num(L.open)>0&&L.date)ev.push({d:L.date,dp:num(L.open),k:'open'});
+ for(const x of ALL){if(x.p!==L.id)continue;if(x.c==='lent')ev.push({d:x.d,dp:x.a,k:'lent',x});else if(x.c==='lendback')ev.push({d:x.d,dp:-x.a,k:'back',x});else if(x.c==='lendint')ev.push({d:x.d,ip:x.a,k:'int',x})}
+ ev.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0);
+ const daily=L.it==='m'?num(L.rate)/100*12/365:L.it==='y'?num(L.rate)/100/365:0;
+ let P=0,acc=0,paidI=0,given=0,back=0,prev=null;const td=todayS();
+ for(const e of ev){if(prev&&e.d>prev)acc+=Math.max(P,0)*daily*dayDiff(prev,e.d);if(!prev||e.d>prev)prev=e.d;if(e.dp>0){P+=e.dp;given+=e.dp}else if(e.dp<0){P+=e.dp;back-=e.dp}if(e.ip)paidI+=e.ip}
+ if(prev&&td>prev)acc+=Math.max(P,0)*daily*dayDiff(prev,td);
+ return {P:Math.max(P,0),acc,paidI,intDue:Math.max(acc-paidI,0),given,back,ev}}
+const lendsDue=()=>(S.cfg.lends||[]).reduce((t,L)=>{const c=lendCalc(L);return t+c.P+c.intDue},0);
+const rateText=L=>L.it==='m'?`నెలకు ${num(L.rate)}% (₹100కి నెలకు ₹${num(L.rate)})`:L.it==='y'?`సంవత్సరానికి ${num(L.rate)}%`:'వడ్డీ లేదు';
+function lendSection(){
+ const Ls=S.cfg.lends||[],D=Ls.map(L=>({L,c:lendCalc(L)}));const totP=D.reduce((t,d)=>t+d.c.P,0),totI=D.reduce((t,d)=>t+d.c.intDue,0);
+ const open=D.filter(d=>d.c.P+d.c.intDue>1).sort((a,b)=>(b.c.P+b.c.intDue)-(a.c.P+a.c.intDue)),done=D.filter(d=>d.c.P+d.c.intDue<=1);
+ const card=({L,c})=>{const tot=c.P+c.intDue,over=L.due&&L.due<todayS()&&tot>1;
+  return `<article class="lcard" style="${tot<=1?'opacity:.75':''}"><div class="lhead"><div><h3>${esc(L.name)}</h3><span class="note">${L.phone?esc(L.phone)+' · ':''}${L.date?'మొదలు '+esc(dLabel(parseD(L.date)))+' '+esc(L.date.slice(0,4))+' · ':''}${rateText(L)}</span></div>${tot<=1?'<span class="tag g">పూర్తిగా వచ్చింది</span>':over?'<span class="tag r">తేదీ దాటింది</span>':''}</div>
+  <div><span class="note">మొత్తం రావాల్సింది</span><div class="big ${tot>1?'c-grn':''}">${inr(tot)}</div></div>
+  <div class="meta"><div><span>అసలు బాకీ</span><b>${inr(c.P)}</b></div><div><span>వడ్డీ (ఇప్పటివరకు)</span><b>${inr(c.intDue)}</b></div><div><span>మొత్తం ఇచ్చింది</span><b>${inr(c.given)}</b></div><div><span>తిరిగి వచ్చింది</span><b>${inr(c.back+c.paidI)}</b></div></div>
+  ${L.due?`<p class="note ${over?'c-red':''}" style="margin:0">తిరిగి ఇస్తానన్న తేదీ: ${esc(dLabel(parseD(L.due)))} ${esc(L.due.slice(0,4))}</p>`:''}${L.note?`<p class="note" style="margin:0">${esc(L.note)}</p>`:''}
+  ${c.ev.length?`<details><summary class="note" style="cursor:pointer">చరిత్ర (${c.ev.length})</summary><div class="catl" style="padding-left:0">${c.ev.map(e=>`<div><span>${esc(dLabel(parseD(e.d)))} ${esc(e.d.slice(0,4))} · ${e.k==='open'?'మొదట ఇచ్చింది':e.k==='lent'?'ఇచ్చింది':e.k==='back'?'అసలు వచ్చింది':'వడ్డీ వచ్చింది'}</span><span class="${e.k==='back'||e.k==='int'?'c-grn':''}">${inr(e.dp?Math.abs(e.dp):e.ip)}</span></div>`).join('')}</div></details>`:''}
+  <div class="row">${tot>1?`<button class="btn sm pri" data-act="lend-recv" data-id="${esc(L.id)}">తిరిగి వచ్చింది</button>`:''}<button class="btn sm" data-act="lend-more" data-id="${esc(L.id)}">ఇంకా ఇచ్చాను</button><button class="btn sm" data-act="lend-edit" data-id="${esc(L.id)}">మార్చు</button></div></article>`};
+ return `<div class="row" style="justify-content:space-between;align-items:flex-end;margin-top:36px;border-top:1px solid var(--line);padding-top:24px"><div><h1 style="font-size:clamp(26px,3.6vw,38px)">${totP+totI>1?`నాకు రావాల్సింది ${inr(totP+totI)}`:'నేను ఇచ్చిన అప్పులు'}</h1><p class="sub">${totP+totI>1?`అసలు ${inr(totP)} + వడ్డీ ${inr(totI)} · ${open.length} మంది దగ్గర`:'ఎవరికైనా డబ్బు అప్పుగా ఇస్తే ఇక్కడ add చేయండి. వడ్డీతో లేదా లేకుండా లెక్కిస్తాం.'}</p></div><button class="btn pri" data-act="lend-edit">+ అప్పు ఇచ్చాను</button></div>
+ ${open.length?`<div class="cards">${open.map(card).join('')}</div>`:''}
+ ${done.length?`<details style="margin-top:16px"><summary class="note" style="cursor:pointer">పూర్తిగా వచ్చినవి (${done.length})</summary><div class="cards">${done.map(card).join('')}</div></details>`:''}
+ <p class="note" style="margin-top:12px">వడ్డీ = సాధారణ వడ్డీ (simple interest), మిగిలిన అసలు మీద రోజువారీగా. డబ్బు తిరిగి వచ్చినప్పుడు ముందు వడ్డీకి, మిగతాది అసలుకి వేస్తాం (మీరు మార్చొచ్చు). అసలు తిరిగి రావడం ఆదాయం కాదు; వడ్డీ మాత్రమే ఆదాయంగా లెక్కిస్తాం.</p>`}
+function openLend(id){
+ const L=(S.cfg.lends||[]).find(x=>x.id===id),v=L||{it:'',rate:'',date:todayS()};
+ openSheet(`<h2>${L?'అప్పు వివరాలు మార్చు':'అప్పు ఇచ్చాను'}</h2><div class="form">
+ ${fld('ln2','ఎవరికి (పేరు)',v.name,'text','maxlength="60" placeholder="ఉదా: రమేష్"')}${fld('lph','ఫోన్ (ఐచ్ఛికం)',v.phone,'tel','maxlength="20"')}
+ ${L?'':`${fld('lamt','ఎంత ఇచ్చారు (₹)','','text','inputmode="decimal"')}${fld('ldt','ఎప్పుడు ఇచ్చారు',todayS(),'date')}
+ <label class="fl">ఎలా ఇచ్చారు<select id="lmd">${['cash','upi','bank'].map(k=>`<option value="${k}">${MODES[k]}</option>`).join('')}</select></label>
+ <label class="chk full" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="ltx" checked style="width:20px;height:20px;margin-top:3px"><span>ఈ డబ్బు నా ఈ నెల లెక్కలో "అప్పు ఇచ్చింది" గా రావాలి. (ఎప్పుడో ఇచ్చిన పాత అప్పు అయితే టిక్ తీసేయండి; అప్పుడు బాకీ మాత్రమే నమోదవుతుంది.)</span></label>`}
+ ${L&&num(L.open)>0?fld('lopen','మొదట ఇచ్చిన మొత్తం (₹)',L.open,'text','inputmode="decimal"')+fld('ldt2','మొదట ఇచ్చిన తేదీ',L.date,'date'):''}
+ <label class="fl">వడ్డీ<select id="lit"><option value="" ${!v.it?'selected':''}>వడ్డీ లేదు</option><option value="m" ${v.it==='m'?'selected':''}>నెలకు % (రూపాయి వడ్డీ = 1%)</option><option value="y" ${v.it==='y'?'selected':''}>సంవత్సరానికి %</option></select></label>
+ <label class="fl" id="lrw">వడ్డీ రేటు (%)<input id="lrate" inputmode="decimal" value="${esc(v.rate)}" placeholder="ఉదా: 1 లేదా 2"></label>
+ ${fld('ldue','తిరిగి ఇస్తానన్న తేదీ (ఐచ్ఛికం)',v.due,'date')}${fld('lnote','నోట్ (ఐచ్ఛికం)',v.note,'text','maxlength="100" placeholder="ఉదా: బైక్ రిపేర్ కోసం"')}
+ <p class="note full" id="lhint"></p></div>
+ <p class="err" id="lerr"></p><div class="acts"><button class="btn pri" id="lsave">సేవ్</button>${L?'<button class="btn danger" id="ldel">తొలగించు</button>':''}<button class="btn" id="lcan">రద్దు</button></div>`);
+ const vis=()=>{const it=$('#lit').value,r=num($('#lrate').value);$('#lrw').hidden=!it;const a=L?lendCalc(L).P:num($('#lamt')?.value);$('#lhint').textContent=it&&r>0&&a>0?`${inr(a)} మీద ${it==='m'?'నెలకు':'సంవత్సరానికి'} సుమారు ${inr(it==='m'?a*r/100:a*r/100)} వడ్డీ.`:''};vis();
+ $('#lit').onchange=vis;$('#lrate').oninput=vis;if($('#lamt'))$('#lamt').oninput=vis;$('#lcan').onclick=closeSheet;
+ if($('#ldt'))$('#ldt').onchange=()=>{$('#ltx').checked=$('#ldt').value.slice(0,7)===curYM()};
+ if(L)$('#ldel').onclick=()=>{const n=ALL.filter(x=>x.p===L.id).length;confirmSheet('అప్పు రికార్డ్ తొలగించాలా?',`"${L.name}" వివరాలు తొలగిపోతాయి.${n?` దీనికి సంబంధించిన ${n} ఎంట్రీలు లావాదేవీల్లో అలాగే ఉంటాయి.`:''}`,'తొలగించు',()=>{S.cfg.lends=S.cfg.lends.filter(x=>x.id!==L.id);touch(['cfg']);render()})};
+ $('#lsave').onclick=()=>{const e=t=>{$('#lerr').textContent=t};const name=$('#ln2').value.trim();if(!name)return e('పేరు ఇవ్వండి.');
+  const it=$('#lit').value,rate=num($('#lrate').value);if(it&&!(rate>0))return e('వడ్డీ రేటు ఇవ్వండి.');
+  const due=$('#ldue').value;const base={name,phone:$('#lph').value.trim(),it,rate:it?rate:0,due:/^\d{4}-\d{2}-\d{2}$/.test(due)?due:'',note:$('#lnote').value.trim()};
+  S.cfg.lends=S.cfg.lends||[];
+  if(L){Object.assign(L,base);if($('#lopen')){L.open=num($('#lopen').value);const d2=$('#ldt2').value;if(/^\d{4}-\d{2}-\d{2}$/.test(d2))L.date=d2}touch(['cfg']);closeSheet();render();toast('సేవ్ అయింది');return}
+  const amt=num($('#lamt').value),dt=$('#ldt').value;if(!(amt>0))return e('ఎంత ఇచ్చారో ఇవ్వండి.');if(!/^\d{4}-\d{2}-\d{2}$/.test(dt))return e('తేదీ ఇవ్వండి.');
+  const o={id:uid(),...base,date:dt,open:0};if($('#ltx').checked){upsert({id:uid(),t:'out',a:amt,c:'lent',d:dt,m:$('#lmd').value,k:'',l:'',nw:'',n:'',p:o.id})}else o.open=amt;
+  S.cfg.lends.push(o);touch(['cfg']);closeSheet();render();toast(`${name}కి ${inr(amt)} అప్పు నమోదైంది`)}}
+function openLendMove(id,recv){
+ const L=(S.cfg.lends||[]).find(x=>x.id===id);if(!L)return;const c=lendCalc(L);
+ openSheet(`<h2>${recv?`${esc(L.name)} నుంచి తిరిగి వచ్చింది`:`${esc(L.name)}కి ఇంకా ఇచ్చాను`}</h2>${recv?`<p class="note">ఇప్పుడు రావాల్సింది: అసలు ${inr(c.P)} + వడ్డీ ${inr(c.intDue)} = <b>${inr(c.P+c.intDue)}</b></p>`:''}<div class="form">
+ ${fld('mva','ఎంత (₹)',recv?Math.round(c.P+c.intDue):'','text','inputmode="decimal"')}${fld('mvd','తేదీ',todayS(),'date')}
+ <label class="fl">ఎలా<select id="mvm">${['cash','upi','bank'].map(k=>`<option value="${k}">${MODES[k]}</option>`).join('')}</select></label>
+ ${recv?`${fld('mvi','అందులో వడ్డీ (₹)','','text','inputmode="decimal"')}${fld('mvp','అందులో అసలు (₹)','','text','inputmode="decimal"')}<p class="note full">ముందు వడ్డీకి, మిగతాది అసలుకి వేశాం. వడ్డీ వదిలేస్తే "అందులో వడ్డీ" ని 0 చేయండి.</p>`:''}</div>
+ <p class="err" id="mverr"></p><div class="acts"><button class="btn pri" id="mvs">సేవ్</button><button class="btn" id="mvc">రద్దు</button></div>`);
+ const split=()=>{if(!recv)return;const a=num($('#mva').value),i=Math.min(a,Math.round(c.intDue));$('#mvi').value=i;$('#mvp').value=Math.max(0,Math.round((a-i)*100)/100)};split();
+ if(recv){$('#mva').oninput=split;$('#mvi').oninput=()=>{const a=num($('#mva').value),i=Math.min(num($('#mvi').value),a);$('#mvp').value=Math.max(0,Math.round((a-i)*100)/100)}}
+ $('#mvc').onclick=closeSheet;
+ $('#mvs').onclick=()=>{const a=num($('#mva').value),d=$('#mvd').value,m=$('#mvm').value,e=t=>{$('#mverr').textContent=t};if(!(a>0))return e('అమౌంట్ ఇవ్వండి.');if(!/^\d{4}-\d{2}-\d{2}$/.test(d))return e('తేదీ ఇవ్వండి.');
+  if(!recv){upsert({id:uid(),t:'out',a,c:'lent',d,m,k:'',l:'',nw:'',n:'',p:L.id});closeSheet();render();toast('నమోదైంది');return}
+  const i=num($('#mvi').value),p=num($('#mvp').value);if(Math.abs(i+p-a)>1)return e('వడ్డీ + అసలు = మొత్తం అవ్వాలి.');
+  if(p>0)upsert({id:uid(),t:'in',a:p,c:'lendback',d,m,k:'',l:'',nw:'',n:'',p:L.id});if(i>0)upsert({id:uid(),t:'in',a:i,c:'lendint',d,m,k:'',l:'',nw:'',n:'',p:L.id});
+  closeSheet();render();const c2=lendCalc(L);toast(c2.P+c2.intDue<=1?`${L.name} అప్పు పూర్తిగా తీరింది!`:`నమోదైంది. ఇంకా ${inr(c2.P+c2.intDue)} రావాలి.`)}}
+
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||sh.contains(b))return;const a=b.dataset.act,id=b.dataset.id;
  if(a==='bud-edit')openBudget();
  else if(a==='rec-edit')openRec(id);
- else if(a==='rec-add'){const r=(S.cfg.rec||[]).find(x=>x.id===id);if(r)openEntry(null,{c:r.c,a:String(num(r.a)),m:r.m,k:r.k,l:r.l,n:r.n,rid:r.id,d:curYM()+'-'+pad(Math.min(+r.day||1,daysIn(curYM())))})}
- else if(a==='rec-skip'){const r=(S.cfg.rec||[]).find(x=>x.id===id);if(r){r.skip=curYM();touch(['cfg']);render();toast('ఈ నెలకి వదిలేశాం')}}
+ else if(a==='rec-add'){const r=(S.cfg.rec||[]).find(x=>x.id===id);if(r)openEntry(null,{c:r.c,a:String(num(r.a)),m:r.m,k:r.k,l:r.l,n:r.n,rid:r.id,d:r.next&&r.next<=todayS()?r.next:todayS()})}
+ else if(a==='rec-skip'){const r=(S.cfg.rec||[]).find(x=>x.id===id);if(r&&r.next){r.next=recNext(r);touch(['cfg']);render();toast('ఈసారికి వదిలేశాం. తర్వాతి తేదీ '+dLabel(parseD(r.next)))}}
  else if(a==='goal-edit')openGoal(id);
  else if(a==='goal-ef'){const av=avgMonths(3);openGoal(null,{name:'ఎమర్జెన్సీ ఫండ్',target:Math.round(av.tot*6/1000)*1000||'',ef:1})}
- else if(a==='ann-edit')openAnnual(id)});
+ else if(a==='ann-edit')openAnnual(id);
+ else if(a==='lend-edit')openLend(id);
+ else if(a==='lend-recv')openLendMove(id,1);
+ else if(a==='lend-more')openLendMove(id,0)});
 
 /* ---------- PWA ---------- */
 let instEvt=null;
@@ -991,7 +1116,7 @@ function csv(){const q=v=>{const s=String(v??'');return /[",\n]/.test(s)?'"'+s.r
  return '﻿'+rows.map(r=>r.map(q).join(',')).join('\n')}
 function importData(o){
  if(!o||typeof o!=='object'||!o.cfg||!o.tx||typeof o.tx!=='object')throw 0;
- const tx={};for(const [m,arr] of Object.entries(o.tx)){if(!/^\d{4}-\d{2}$/.test(m)||!Array.isArray(arr))continue;tx[m]=arr.filter(x=>x&&typeof x.id==='string'&&(x.t==='in'||x.t==='out')&&num(x.a)>0&&typeof x.c==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.d)).map(x=>({id:x.id,t:x.t,a:num(x.a),c:x.c,d:x.d,m:MODES[x.m]?x.m:'upi',k:String(x.k||''),l:String(x.l||''),nw:x.nw==='want'?'want':x.nw==='need'?'need':'',n:String(x.n||'').slice(0,80),goal:String(x.goal||'').slice(0,40),rid:String(x.rid||'').slice(0,40)}));if(!tx[m].length)delete tx[m]}
+ const tx={};for(const [m,arr] of Object.entries(o.tx)){if(!/^\d{4}-\d{2}$/.test(m)||!Array.isArray(arr))continue;tx[m]=arr.filter(x=>x&&typeof x.id==='string'&&(x.t==='in'||x.t==='out')&&num(x.a)>0&&typeof x.c==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.d)).map(x=>({id:x.id,t:x.t,a:num(x.a),c:x.c,d:x.d,m:MODES[x.m]?x.m:'upi',k:String(x.k||''),l:String(x.l||''),nw:x.nw==='want'?'want':x.nw==='need'?'need':'',n:String(x.n||'').slice(0,80),goal:String(x.goal||'').slice(0,40),rid:String(x.rid||'').slice(0,40),p:String(x.p||'').slice(0,40),per:PERRE.test(x.per||'')||x.per==='life'?x.per:''}));if(!tx[m].length)delete tx[m]}
  const arr=a=>Array.isArray(a)?a.filter(x=>x&&typeof x==='object'&&typeof x.id==='string'):[];
  const okB=b=>b&&typeof b.iv==='string'&&typeof b.ct==='string';
  const notes={};if(o.notes&&typeof o.notes==='object')for(const n of Object.values(o.notes)){if(!n||typeof n.id!=='string'||!/^[A-Za-z0-9_-]{1,60}$/.test(n.id)||!['personal','office'].includes(n.sec))continue;const lk=n.lock&&okB(n.enc);notes[n.id]={id:n.id,sec:n.sec,title:lk?'':String(n.title||'').slice(0,120),body:lk?'':String(n.body||''),pin:n.pin?1:0,lock:lk?1:0,upd:num(n.upd)||Date.now()};if(lk)notes[n.id].enc={iv:n.enc.iv,ct:n.enc.ct}}

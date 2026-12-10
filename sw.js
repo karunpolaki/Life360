@@ -1,5 +1,5 @@
 // Life360 service worker: app works offline after the first visit.
-const V = 'life360-v1';
+const V = 'life360-v2';
 const FONTS = 'life360-fonts';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 

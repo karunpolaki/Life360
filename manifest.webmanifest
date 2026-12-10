@@ -7,17 +7,41 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#10191e",
-  "theme_color": "#10191e",
+  "background_color": "#4608c8",
+  "theme_color": "#4608c8",
   "lang": "te",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    {"name": "లిస్ట్", "url": "./#list"},
-    {"name": "పర్సనల్ నోట్స్", "url": "./#p-notes"},
-    {"name": "ప్లాన్", "url": "./#plan"}
+    {
+      "name": "లిస్ట్",
+      "url": "./#list"
+    },
+    {
+      "name": "పర్సనల్ నోట్స్",
+      "url": "./#p-notes"
+    },
+    {
+      "name": "ప్లాన్",
+      "url": "./#plan"
+    }
   ]
 }
